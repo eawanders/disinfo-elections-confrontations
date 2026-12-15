@@ -3,3 +3,4 @@ data/raw/*
 !data/raw/confrontations_coding/
 __pycache__/
 .DS_Store
+data/derived/prereg_results_synthetic.csv

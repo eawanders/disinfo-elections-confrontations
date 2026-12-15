@@ -47,8 +47,9 @@ confronting state?
      pull also covers January to June 2025, to check that its fields match the
      Hugging Face copy. We record the pull date and the file hash (`MANIFEST.txt`).
 2. **Confrontations** (our coding): dated public acts by a sample government aimed at
-   Russia. Rules: `data/raw/confrontations_coding/RULES.md`. 288 events, 2015 to June
-   2025; a random audit of 55 events confirmed 87% exactly.
+   Russia. Rules: `data/raw/confrontations_coding/RULES.md`. 238 events from 2015 to June
+   2025 and 76 from July 2025 to November 2026; a random audit of 55 of the earlier
+   events confirmed 87% exactly.
 3. **Elections** (our coding): national lower-house elections and powerful-president
    elections, round 1 dates.
 4. **GDELT 1.0** daily event files, for the secondary test S1 (section 5.8).
@@ -76,8 +77,11 @@ to November 2026.
 
 **3.2 Measured variables.**
 - **Cases (H2):** the number of EUvsDisinfo cases that list the country under "countries
-  / regions discussed", by publication month (as in `code/01_data_checks.py`; "UK"
-  matched to "United Kingdom").
+  / regions discussed", by publication month. Label rules, as in
+  `code/01_data_checks.py`: "UK" is the United Kingdom, "The Netherlands" is the
+  Netherlands, "Czechia" is the Czech Republic, and "Baltic states" counts for Estonia,
+  Latvia and Lithuania. `code/14_prereg_tests.py` reproduces the earlier counts for
+  2015 to June 2025 exactly (8,837 case-country pairs).
 - **Hostile share (H1):** among the country's cases in that month, the share that carry
   at least one tag from the set.
   - Set A: `Russophobia`, `Anti-Russian`.
@@ -154,9 +158,10 @@ gets two sets of bins, one for events dated before 1 July 2025 and one for event
   refit the model 1,000 times (seed 2026). The one-sided p-value is (1 + number of draws
   with a contrast at least as large as observed) / (1 + number of draws). Clustered
   one-sided p-values are reported as secondary.
-- Why: on 40 synthetic datasets with no true effect (`--synthetic`), the clustered test
-  for H2a rejected at 0.05 in 20% of runs, because few units are treated in the new
-  period. H1 rejected in 2.5% to 10% of runs, close to the nominal 5%, so H1 keeps
+- Why: on synthetic datasets with no true effect (`--synthetic`), the clustered test
+  for H2a rejected at 0.05 in 20% of 40 runs and in 10% of a second 40, because few
+  units are treated in the new period. Randomisation inference rejected in 5% (H2a)
+  and 2.5% (H2b) of the second 40. Forty runs give a rough check only. H1 rejected in 2.5% to 10% of runs, close to the nominal 5%, so H1 keeps
   clustered standard errors. The calibration scripts are in the repository.
 
 **5.4 Effect size.** Percentage change (Poisson) and percentage points (WLS), with 95%
@@ -165,8 +170,9 @@ confidence intervals.
 **5.5 Missing data.** Cases with no country are dropped. Countries are not imputed.
 Months with no cases have a count of zero (H2) and no hostile share (H1).
 
-**5.6 Power, stated in advance.** H2 has low power: about 500 new country-months, an
-estimated 10 to 20 elections and an unknown number of confrontations. A null H2b is weak
+**5.6 Power, stated in advance.** H2 has low power: 493 new country-months, 13
+qualifying elections (in 13 countries), 76 confrontation events (in 21 countries) and
+614 cases in the whole database for the period. A null H2b is weak
 evidence against a confrontation effect.
 
 **5.7 Robustness (secondary).** For H1 and H2: the strict confrontation list, and
@@ -182,8 +188,7 @@ confrontation itself, and the second averages tone over all documents.
 
 **5.9 Exploratory (labelled as such).** A contrast between new-period and old-period
 confrontation effects. This is a period contrast, **not** a test of generative AI, and we
-will not describe it as one. Language of the case (non-empty from 2021) as a proxy for
-audience.
+will not describe it as one.
 
 **5.10 Limits.** EUvsDisinfo counts and tags reflect the Task Force's monitoring and
 tagging practice as well as Russian output. Month fixed effects absorb changes that
