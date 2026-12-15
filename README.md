@@ -67,8 +67,8 @@ against step 1.
   -12.7% [-31.0, +10.6]; in the month of a confrontation +7.2% [-7.1, +23.8].
 - Pre-registration (`preregistration/`): a confirmatory hostility test (H1), a
   descriptive out-of-sample check on July 2025 to November 2026 (H2) and a secondary
-  GDELT test (S1). **Not yet submitted.** The treatments for the new period are frozen
-  and the cases are pulled but unread.
+  GDELT test (S1). **Registered on OSF on 15 December 2026: https://osf.io/n3xzf**
+  (repository at commit `bc4f8f5`), before the tests ran on real data.
 
 ## Data and licences
 

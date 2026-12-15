@@ -1,8 +1,9 @@
 # Pre-registration: do pro-Kremlin disinformation cases turn hostile after a confrontation?
 
-**Status: DRAFT, not submitted.** Registry: OSF, template "Secondary Data
-Preregistration". Link and DOI: TODO.
-Code and data: github.com/eawanders/disinfo-elections-confrontations, commit TODO.
+**Status: REGISTERED on OSF, 15 December 2026, public.** Template "Secondary Data
+Preregistration". Link: https://osf.io/n3xzf
+Code and data: github.com/eawanders/disinfo-elections-confrontations, commit `bc4f8f5`
+(the state of the repository at registration; the tests had not run on real data).
 Written to the Data Colada [64] rule: exact on the confirmatory analysis, and short.
 
 ## 1. Study information
