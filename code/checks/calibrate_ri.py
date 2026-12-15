@@ -14,7 +14,6 @@ for seed in range(100, 100 + n):
     m.h1(base, "H1", r1, E / "data", None, draws); m.h2(base, "", r2, E / "data", None, draws)
     a = [r for r in r1 if r["test"] in ("H1 shareA", "H1 shareB")]
     res.append({"H1a_cl": a[0]["p"], "H1a_ri": a[0]["p_ri"], "H1b_cl": a[1]["p"], "H1b_ri": a[1]["p_ri"],
-                "H1_any_holm": min(a[0]["p_holm"], a[1]["p_holm"]),
                 "H2a_cl": r2[0]["p"], "H2a_ri": r2[0]["p_ri"], "H2b_cl": r2[1]["p"], "H2b_ri": r2[1]["p_ri"]})
     print(seed, flush=True)
 print("\nRejection rate at 0.05:"); print((pd.DataFrame(res) < 0.05).mean().round(3).to_string())

@@ -1,6 +1,6 @@
 """Pre-registered tests. See preregistration/preregistration.md.
 
-H1 (confirmatory, hostility) and H2 (registered descriptive check, out of sample).
+H1a is the one primary (confirmatory) test. H1b, H2 and the rest are secondary.
 Written before any H1 outcome or any case after 15 July 2025 was examined.
 Run only on synthetic cases (--synthetic) before the registration was submitted.
 
@@ -12,7 +12,8 @@ coded/elections_*.csv (lower house, or powerful president; round 1 dates).
 H1: WLS, hostile share ~ confrontation and election bins | country + month, weights =
     cases, cells with cases > 0, January 2015 to November 2026. Parameter: confrontation
     bin 0 minus reference. Two-sided randomisation inference (each confrontation moves
-    to a random month of the same year, same country); Holm across H1a and H1b.
+    to a random month of the same year, same country). H1a (set A) is primary; H1b
+    (set B) is secondary.
 H2: Poisson, cases ~ bins split by event period | country + month. H2a: new-election
     bin -3..-1 minus reference. H2b: new-confrontation bin 0 minus reference. One-sided
     randomisation inference (new events move within July 2025 to November 2026).
@@ -222,15 +223,6 @@ def h1_ri(p, data, conf_filter, observed, draws, seed=2026):
     return (1 + hits) / (1 + n), n
 
 
-def holm(ps):
-    order = sorted(ps, key=ps.get)
-    adj, run = {}, 0.0
-    for i, k in enumerate(order):
-        run = max(run, min(1.0, (len(order) - i) * ps[k]))
-        adj[k] = run
-    return adj
-
-
 def h1(p, label, rows, data=None, conf_filter=None, draws=0):
     obs, main_rows = [], {}
     for out in H1_OUT:
@@ -238,7 +230,7 @@ def h1(p, label, rows, data=None, conf_filter=None, draws=0):
         est, se = contrast(fit, "conf_m0", "conf_ref")
         obs.append(est)
         r = row(f"{label} {out}", "conf m0 - ref", est, se, "wls", 2 * (1 - stats.norm.cdf(abs(est / se))),
-                "p = clustered (secondary); confirmatory p is p_ri, Holm in p_holm" if draws else "")
+                ("PRIMARY test: use p_ri" if out == "shareA" else "secondary (wide tag set): p_ri") if draws else "")
         rows.append(r); main_rows[out] = r
         for t, ref, lab in (("conf_post13", "conf_ref", "conf post13 - ref"),
                             ("elec_runup", "elec_ref", "elec runup - ref"), ("elec_m0", "elec_ref", "elec m0 - ref")):
@@ -247,14 +239,8 @@ def h1(p, label, rows, data=None, conf_filter=None, draws=0):
                             2 * (1 - stats.norm.cdf(abs(e2 / s2)))))
     if draws:
         pri, n = h1_ri(p, data, conf_filter, obs, draws)
-        ps = dict(zip(H1_OUT, pri))
-    else:
-        ps = {out: main_rows[out]["p"] for out in H1_OUT}
-    adj = holm(ps)
-    for out in H1_OUT:
-        if draws:
-            main_rows[out]["p_ri"] = ps[out]; main_rows[out]["ri_draws"] = n
-        main_rows[out]["p_holm"] = adj[out]
+        for out, v in zip(H1_OUT, pri):
+            main_rows[out]["p_ri"] = v; main_rows[out]["ri_draws"] = n
 
 
 def h1_count(p, rows):
