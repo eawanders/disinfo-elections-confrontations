@@ -1,0 +1,21 @@
+power,country,date_in_file,code,verdict,correct_date,days_off,independent_source_url,problem
+Turkey,Greece,2020-12-12,LEG,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Police arrest; statement did not name Turkey
+Turkey,France,2019-02-05,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Announcement (5 Feb) vs decree (10 Apr): row correctly uses announcement
+Turkey,Netherlands,2017-03-11,EXP,NOT_FOUND,,,,"Not checked: web search and fetch budgets ran out. Row merges two acts on the same day (landing-rights withdrawal, Kaya escorted out); acceptable as one incident. No formal PNG, so EXP is a stretch"
+Turkey,Luxembourg,2015-05-06,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Date inferred from 'a day before' a Turkish statement; not verified to the day
+Turkey,Finland,2019-10-09,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out.
+Turkey,Italy,2019-10-14,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Row notes the decree was later downgraded to a memo; the act may not have happened as announced
+Turkey,Bulgaria,2015-04-24,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Declaration avoids 'genocide'; REC still reasonable
+Turkey,Netherlands,2017-07-07,EXP,RULE_VIOLATION,,,,Not checked (budget out). From row: a 'not welcome' statement with no entry ban or decision; statements without a decision are excluded. Date also inferred ('on Friday')
+Turkey,Austria,2017-07-10,EXP,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Date = article publication day; row notes the decision may be the day before. Entry refusal coded EXP is a stretch (BAN fits better)
+Turkey,Netherlands,2019-10-11,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Date = article publication day; announcement day not checked
+Turkey,Spain,2017-09-29,LEG,NOT_FOUND,,,,"Not checked: web search and fetch budgets ran out. MERGED EVENT: Akhanli cabinet decision of 13 Oct folded in. Refusing extradition is not arrest/charge of the power's agents, so LEG fits poorly; also check whether the Yalcin release was a court ruling"
+Turkey,Austria,2018-12-11,BAN,NOT_FOUND,,,,"Not checked: web search and fetch budgets ran out. Vote date inferred; law also banned PKK and other symbols, so act is not aimed only at Turkey"
+Turkey,Norway,2019-10-10,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Date inferred from 'Thursday' in an 11 Oct article
+Turkey,France,2019-10-12,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out.
+Turkey,Sweden,2025-11-20,LEG,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Row gives govt decision of 13 Nov but codes 20 Nov (first public via AFP); consistent with rule only if 13 Nov decision was not published. Refusal bound by Supreme Court ruling: arguably a court act. LEG fits poorly
+Turkey,Belgium,2015-07-23,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out.
+Turkey,United Kingdom,2019-10-15,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees (Raab Commons statement 15 Oct 2019)
+Turkey,Germany,2016-06-02,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees (Bundestag vote 2 Jun 2016)
+Turkey,Norway,2017-03-22,REC,RULE_VIOLATION,,,,"Not checked (budget out). From row: asylum granted by the Directorate of Immigration (UDI), an agency case decision, not a ministerial/government act; date is report day, not decision day"
+Turkey,Cyprus,2020-09-21,BLK,RULE_VIOLATION,,,,"Not checked (budget out). From row: a negotiating position inside the EU Foreign Affairs Council on Belarus sanctions, not a national act against Turkey; it blocks nothing Turkish. Also position reported from 18 Sep, so 21 Sep is not first public"

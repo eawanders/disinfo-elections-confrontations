@@ -1,0 +1,3 @@
+country,date_in_file,field,correct_value,source_url,reason
+"Czech Republic","2024-05-03","wave","apt28_2024","https://mzv.gov.cz/jnp/en/issues_and_press/press_releases/statement_of_the_mfa_on_the_cyberattacks.html","Coordinated same-day APT28 attribution with Germany (new Germany 2024-05-03 ATT row in addendum uses wave apt28_2024); the row's own notes already propose this label."
+"Germany","2024-04-18","notes","Remove the sentence saying the 3 May 2024 APT28 attribution is merged into this row","https://therecord.media/germany-recalls-russian-ambassador-cyberattack","The 30-day merge rule applies to same-type acts only; the ATT of 3 May 2024 is a different type from this LEG row and is now its own addendum row."

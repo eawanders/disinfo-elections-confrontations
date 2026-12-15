@@ -1,0 +1,134 @@
+country,iso2,type,date_round1,date_round2,early,date_called,president_powerful,annulled_or_rerun,source_url,notes
+Austria,AT,parliamentary,2017-10-15,,1,2017-05-14,,0,https://en.wikipedia.org/wiki/2017_Austrian_legislative_election,Snap election; date_called = Kurz called it on becoming OVP leader; formal National Council dissolution date not verified; ParlGov codes early=0
+Austria,AT,parliamentary,2019-09-29,,1,2019-05-19,,0,https://en.wikipedia.org/wiki/2019_Austrian_legislative_election,Snap after Ibiza affair; date_called = Kurz announcement; election date fixed 12 June 2019; ParlGov codes early=0
+Austria,AT,parliamentary,2024-09-29,,0,,,0,https://en.wikipedia.org/wiki/2024_Austrian_legislative_election,Regular
+Austria,AT,presidential,2016-04-24,2016-05-22,0,,0,1,https://en.wikipedia.org/wiki/2016_Austrian_presidential_election,Runoff of 22 May annulled by Constitutional Court on 1 July 2016; president_powerful=0 is contestable (strong formal powers; ceremonial in practice)
+Austria,AT,presidential,,2016-12-04,0,,0,1,https://en.wikipedia.org/wiki/2016_Austrian_presidential_election,Re-run of the annulled runoff; first planned for 2 October 2016 then postponed; no new first round so date_round1 is empty
+Austria,AT,presidential,2022-10-09,,0,,0,0,https://en.wikipedia.org/wiki/2022_Austrian_presidential_election,Won in first round
+Belgium,BE,parliamentary,2014-05-25,,0,,,0,https://en.wikipedia.org/wiki/2014_Belgian_federal_election,Regular
+Belgium,BE,parliamentary,2019-05-26,,0,,,0,https://en.wikipedia.org/wiki/2019_Belgian_federal_election,Regular
+Belgium,BE,parliamentary,2024-06-09,,0,,,0,https://en.wikipedia.org/wiki/2024_Belgian_federal_election,Regular
+Bulgaria,BG,parliamentary,2014-10-05,,1,2014-08-06,,0,https://en.wikipedia.org/wiki/2014_Bulgarian_parliamentary_election,Government resigned 23 July 2014; assembly dissolved 6 August; ParlGov codes early=0
+Bulgaria,BG,parliamentary,2017-03-26,,1,,,0,https://en.wikipedia.org/wiki/2017_Bulgarian_parliamentary_election,Borisov resigned 14 November 2016; no government formed; date_called not verified
+Bulgaria,BG,parliamentary,2021-04-04,,0,,,0,https://en.wikipedia.org/wiki/April_2021_Bulgarian_parliamentary_election,Regular end of term
+Bulgaria,BG,parliamentary,2021-07-11,,1,,,0,https://en.wikipedia.org/wiki/July_2021_Bulgarian_parliamentary_election,Failed government formation after April 2021; date_called not verified
+Bulgaria,BG,parliamentary,2021-11-14,,1,2021-09-11,,0,https://en.wikipedia.org/wiki/2021_Bulgarian_general_election,Failed formation; last mandate returned 6 September; date_called = president's declaration of the date; decree date not verified; same day as presidential first round
+Bulgaria,BG,parliamentary,2022-10-02,,1,,,0,https://en.wikipedia.org/wiki/2022_Bulgarian_parliamentary_election,Petkov government lost no-confidence vote 22 June 2022; date_called not verified
+Bulgaria,BG,parliamentary,2023-04-02,,1,2023-02-03,,0,https://en.wikipedia.org/wiki/2023_Bulgarian_parliamentary_election,Failed formation; date_called = assembly dissolved
+Bulgaria,BG,parliamentary,2024-06-09,,1,2024-04-09,,0,https://en.wikipedia.org/wiki/June_2024_Bulgarian_parliamentary_election,Rotation agreement failed March 2024; date_called = caretaker government sworn in (uncertain: date agreed on 5 April)
+Bulgaria,BG,parliamentary,2024-10-27,,1,2024-08-27,,0,https://en.wikipedia.org/wiki/October_2024_Bulgarian_parliamentary_election,Failed formation after June 2024; first planned for 20 October; set for 27 October by decree of 27 August
+Bulgaria,BG,presidential,2016-11-06,2016-11-13,0,,0,0,https://en.wikipedia.org/wiki/2016_Bulgarian_presidential_election,
+Bulgaria,BG,presidential,2021-11-14,2021-11-21,0,,0,0,https://en.wikipedia.org/wiki/2021_Bulgarian_general_election,Same day as parliamentary election
+Croatia,HR,parliamentary,2015-11-08,,0,,,0,https://en.wikipedia.org/wiki/2015_Croatian_parliamentary_election,Regular
+Croatia,HR,parliamentary,2016-09-11,,1,2016-06-20,,0,https://en.wikipedia.org/wiki/2016_Croatian_parliamentary_election,No-confidence vote 16 June 2016; date_called = self-dissolution vote (effective 15 July); ParlGov codes early=0
+Croatia,HR,parliamentary,2020-07-05,,1,2020-05-18,,0,https://en.wikipedia.org/wiki/2020_Croatian_parliamentary_election,Contestable: self-dissolution a few months before term end; no government collapse; date_called = dissolution vote; ParlGov codes early=0
+Croatia,HR,parliamentary,2024-04-17,,1,2024-03-14,,0,https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election,Contestable: self-dissolution a few months before term end; date_called = dissolution vote; president set the date 15 March
+Croatia,HR,presidential,2014-12-28,2015-01-11,0,,0,0,https://en.wikipedia.org/wiki/2014%E2%80%9315_Croatian_presidential_election,
+Croatia,HR,presidential,2019-12-22,2020-01-05,0,,0,0,https://en.wikipedia.org/wiki/2019%E2%80%9320_Croatian_presidential_election,
+Croatia,HR,presidential,2024-12-29,2025-01-12,0,,0,0,https://en.wikipedia.org/wiki/2024%E2%80%9325_Croatian_presidential_election,
+Cyprus,CY,parliamentary,2016-05-22,,0,,,0,https://en.wikipedia.org/wiki/2016_Cypriot_legislative_election,Regular
+Cyprus,CY,parliamentary,2021-05-30,,0,,,0,https://en.wikipedia.org/wiki/2021_Cypriot_legislative_election,Regular
+Cyprus,CY,presidential,2018-01-28,2018-02-04,0,,1,0,https://en.wikipedia.org/wiki/2018_Cypriot_presidential_election,Full presidential system
+Cyprus,CY,presidential,2023-02-05,2023-02-12,0,,1,0,https://en.wikipedia.org/wiki/2023_Cypriot_presidential_election,Full presidential system
+Czech Republic,CZ,parliamentary,2017-10-20,,0,,,0,https://en.wikipedia.org/wiki/2017_Czech_parliamentary_election,Two-day vote 20-21 October; ParlGov records 2017-10-21
+Czech Republic,CZ,parliamentary,2021-10-08,,0,,,0,https://en.wikipedia.org/wiki/2021_Czech_parliamentary_election,Two-day vote 8-9 October; ParlGov records 2021-10-09
+Czech Republic,CZ,parliamentary,2025-10-03,,0,,,0,https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election,Two-day vote 3-4 October
+Czech Republic,CZ,presidential,2018-01-12,2018-01-26,0,,0,0,https://en.wikipedia.org/wiki/2018_Czech_presidential_election,Two-day rounds: 12-13 and 26-27 January
+Czech Republic,CZ,presidential,2023-01-13,2023-01-27,0,,0,0,https://en.wikipedia.org/wiki/2023_Czech_presidential_election,Two-day rounds: 13-14 and 27-28 January
+Denmark,DK,parliamentary,2015-06-18,,0,,,0,https://en.wikipedia.org/wiki/2015_Danish_general_election,End of term (latest possible 14 September 2015); announced 27 May 2015
+Denmark,DK,parliamentary,2019-06-05,,0,,,0,https://en.wikipedia.org/wiki/2019_Danish_general_election,End of term (latest possible 17 June 2019); announced 7 May 2019
+Denmark,DK,parliamentary,2022-11-01,,1,2022-10-05,,0,https://en.wikipedia.org/wiki/2022_Danish_general_election,Called after Social Liberal ultimatum; latest possible 4 June 2023; Faroe Islands voted 31 October
+Estonia,EE,parliamentary,2015-03-01,,0,,,0,https://en.wikipedia.org/wiki/2015_Estonian_parliamentary_election,Regular
+Estonia,EE,parliamentary,2019-03-03,,0,,,0,https://en.wikipedia.org/wiki/2019_Estonian_parliamentary_election,Regular
+Estonia,EE,parliamentary,2023-03-05,,0,,,0,https://en.wikipedia.org/wiki/2023_Estonian_parliamentary_election,Regular
+Finland,FI,parliamentary,2015-04-19,,0,,,0,https://en.wikipedia.org/wiki/2015_Finnish_parliamentary_election,Regular
+Finland,FI,parliamentary,2019-04-14,,0,,,0,https://en.wikipedia.org/wiki/2019_Finnish_parliamentary_election,Regular
+Finland,FI,parliamentary,2023-04-02,,0,,,0,https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election,Regular
+Finland,FI,presidential,2018-01-28,,0,,0,0,https://en.wikipedia.org/wiki/2018_Finnish_presidential_election,Won in first round; president_powerful=0 is contestable (president leads foreign policy)
+Finland,FI,presidential,2024-01-28,2024-02-11,0,,0,0,https://en.wikipedia.org/wiki/2024_Finnish_presidential_election,president_powerful=0 is contestable (president leads foreign policy)
+France,FR,parliamentary,2017-06-11,2017-06-18,0,,,0,https://en.wikipedia.org/wiki/2017_French_legislative_election,Regular; ParlGov records the second-round date
+France,FR,parliamentary,2022-06-12,2022-06-19,0,,,0,https://en.wikipedia.org/wiki/2022_French_legislative_election,Regular; ParlGov records the second-round date
+France,FR,parliamentary,2024-06-30,2024-07-07,1,2024-06-09,,0,https://en.wikipedia.org/wiki/2024_French_legislative_election,Macron dissolved the National Assembly on the night of the European election
+France,FR,presidential,2017-04-23,2017-05-07,0,,1,0,https://en.wikipedia.org/wiki/2017_French_presidential_election,
+France,FR,presidential,2022-04-10,2022-04-24,0,,1,0,https://en.wikipedia.org/wiki/2022_French_presidential_election,
+Germany,DE,parliamentary,2017-09-24,,0,,,0,https://en.wikipedia.org/wiki/2017_German_federal_election,Regular
+Germany,DE,parliamentary,2021-09-26,,0,,,0,https://en.wikipedia.org/wiki/2021_German_federal_election,Regular; partial repeat vote in Berlin later (not a separate row)
+Germany,DE,parliamentary,2025-02-23,,1,2024-12-27,,0,https://en.wikipedia.org/wiki/2025_German_federal_election,Coalition collapsed 2024; chancellor lost confidence motion; date_called = formal dissolution by the president
+Greece,GR,parliamentary,2015-01-25,,1,2014-12-29,,0,https://en.wikipedia.org/wiki/January_2015_Greek_parliamentary_election,Parliament failed to elect a president 29 December 2014; formal dissolution decree 31 December
+Greece,GR,parliamentary,2015-09-20,,1,2015-08-20,,0,https://en.wikipedia.org/wiki/September_2015_Greek_parliamentary_election,date_called = Tsipras resignation announcement; dissolution decree 28 August; ParlGov codes early=0
+Greece,GR,parliamentary,2019-07-07,,1,2019-05-26,,0,https://en.wikipedia.org/wiki/2019_Greek_parliamentary_election,Contestable: called by Tsipras after European election defeat; about three months before term end; ParlGov codes early=0
+Greece,GR,parliamentary,2023-05-21,,0,,,0,https://en.wikipedia.org/wiki/May_2023_Greek_parliamentary_election,Contestable: Wikipedia calls it snap (dissolution requested 22 April 2023); held weeks before term end with no government collapse; ParlGov codes early=0
+Greece,GR,parliamentary,2023-06-25,,1,,,0,https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election,No government formed after May 2023; caretaker PM appointed 25 May; dissolution date not verified
+Hungary,HU,parliamentary,2014-04-06,,0,,,0,https://en.wikipedia.org/wiki/2014_Hungarian_parliamentary_election,Regular
+Hungary,HU,parliamentary,2018-04-08,,0,,,0,https://en.wikipedia.org/wiki/2018_Hungarian_parliamentary_election,Regular
+Hungary,HU,parliamentary,2022-04-03,,0,,,0,https://en.wikipedia.org/wiki/2022_Hungarian_parliamentary_election,Regular
+Ireland,IE,parliamentary,2016-02-26,,0,,,0,https://en.wikipedia.org/wiki/2016_Irish_general_election,End of term (Dail had to be dissolved by 9 March 2016); dissolved 3 February
+Ireland,IE,parliamentary,2020-02-08,,1,2020-01-14,,0,https://en.wikipedia.org/wiki/2020_Irish_general_election,Taoiseach sought dissolution about a year before term end; ParlGov codes early=0
+Ireland,IE,parliamentary,2024-11-29,,1,2024-11-06,,0,https://en.wikipedia.org/wiki/2024_Irish_general_election,Contestable: latest possible date 22 March 2025 (113 days later); date_called = Harris confirmed; Dail dissolved 8 November
+Ireland,IE,presidential,2018-10-26,,0,,0,0,https://en.wikipedia.org/wiki/2018_Irish_presidential_election,Single round (ranked ballot)
+Ireland,IE,presidential,2025-10-24,,0,,0,0,https://en.wikipedia.org/wiki/2025_Irish_presidential_election,Single round (ranked ballot)
+Italy,IT,parliamentary,2018-03-04,,0,,,0,https://en.wikipedia.org/wiki/2018_Italian_general_election,End of term; parliament dissolved 28 December 2017
+Italy,IT,parliamentary,2022-09-25,,1,2022-07-21,,0,https://en.wikipedia.org/wiki/2022_Italian_general_election,Draghi government fell; president dissolved parliament
+Latvia,LV,parliamentary,2014-10-04,,0,,,0,https://en.wikipedia.org/wiki/2014_Latvian_parliamentary_election,Regular (three-year term after the 2011 early election)
+Latvia,LV,parliamentary,2018-10-06,,0,,,0,https://en.wikipedia.org/wiki/2018_Latvian_parliamentary_election,Regular
+Latvia,LV,parliamentary,2022-10-01,,0,,,0,https://en.wikipedia.org/wiki/2022_Latvian_parliamentary_election,Regular
+Lithuania,LT,parliamentary,2016-10-09,2016-10-23,0,,,0,https://en.wikipedia.org/wiki/2016_Lithuanian_parliamentary_election,Regular; runoffs in single-member seats
+Lithuania,LT,parliamentary,2020-10-11,2020-10-25,0,,,0,https://en.wikipedia.org/wiki/2020_Lithuanian_parliamentary_election,Regular; runoffs in single-member seats
+Lithuania,LT,parliamentary,2024-10-13,2024-10-27,0,,,0,https://en.wikipedia.org/wiki/2024_Lithuanian_parliamentary_election,Regular; runoffs in single-member seats
+Lithuania,LT,presidential,2014-05-11,2014-05-25,0,,1,0,https://en.wikipedia.org/wiki/2014_Lithuanian_presidential_election,president_powerful=1 is contestable (semi-presidential; powers mainly in foreign policy)
+Lithuania,LT,presidential,2019-05-12,2019-05-26,0,,1,0,https://en.wikipedia.org/wiki/2019_Lithuanian_presidential_election,president_powerful=1 is contestable
+Lithuania,LT,presidential,2024-05-12,2024-05-26,0,,1,0,https://en.wikipedia.org/wiki/2024_Lithuanian_presidential_election,president_powerful=1 is contestable
+Luxembourg,LU,parliamentary,2018-10-14,,0,,,0,https://en.wikipedia.org/wiki/2018_Luxembourg_general_election,Regular
+Luxembourg,LU,parliamentary,2023-10-08,,0,,,0,https://en.wikipedia.org/wiki/2023_Luxembourg_general_election,Regular
+Malta,MT,parliamentary,2017-06-03,,1,2017-05-01,,0,https://en.wikipedia.org/wiki/2017_Maltese_general_election,Snap election announced by Muscat
+Malta,MT,parliamentary,2022-03-26,,0,,,0,https://en.wikipedia.org/wiki/2022_Maltese_general_election,Contestable: announced 20 February 2022; coded end-of-term; latest legal date not verified
+Netherlands,NL,parliamentary,2017-03-15,,0,,,0,https://en.wikipedia.org/wiki/2017_Dutch_general_election,Regular
+Netherlands,NL,parliamentary,2021-03-17,,0,,,0,https://en.wikipedia.org/wiki/2021_Dutch_general_election,Regular date; voting 15-17 March (Covid); cabinet resigned 15 January 2021 but the date did not change
+Netherlands,NL,parliamentary,2023-11-22,,1,,,0,https://en.wikipedia.org/wiki/2023_Dutch_general_election,Cabinet collapsed 7 July 2023; date the election was formally set not verified
+Netherlands,NL,parliamentary,2025-10-29,,1,,,0,https://en.wikipedia.org/wiki/2025_Dutch_general_election,Cabinet collapsed 3 June 2025; date the election was formally set not verified
+Poland,PL,parliamentary,2015-10-25,,0,,,0,https://en.wikipedia.org/wiki/2015_Polish_parliamentary_election,Regular
+Poland,PL,parliamentary,2019-10-13,,0,,,0,https://en.wikipedia.org/wiki/2019_Polish_parliamentary_election,Regular
+Poland,PL,parliamentary,2023-10-15,,0,,,0,https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election,Regular
+Poland,PL,presidential,2015-05-10,2015-05-24,0,,1,0,https://en.wikipedia.org/wiki/2015_Polish_presidential_election,president_powerful=1 is contestable (veto power; government led by PM)
+Poland,PL,presidential,2020-06-28,2020-07-12,0,,1,0,https://en.wikipedia.org/wiki/2020_Polish_presidential_election,Originally scheduled 10 May 2020; that vote did not take place (Covid); new date ordered 3 June 2020; not coded as annulled
+Poland,PL,presidential,2025-05-18,2025-06-01,0,,1,0,https://en.wikipedia.org/wiki/2025_Polish_presidential_election,president_powerful=1 is contestable
+Portugal,PT,parliamentary,2015-10-04,,0,,,0,https://en.wikipedia.org/wiki/2015_Portuguese_legislative_election,Regular
+Portugal,PT,parliamentary,2019-10-06,,0,,,0,https://en.wikipedia.org/wiki/2019_Portuguese_legislative_election,Regular
+Portugal,PT,parliamentary,2022-01-30,,1,2021-11-04,,0,https://en.wikipedia.org/wiki/2022_Portuguese_legislative_election,Budget rejected October 2021; president announced dissolution
+Portugal,PT,parliamentary,2024-03-10,,1,2023-11-09,,0,https://en.wikipedia.org/wiki/2024_Portuguese_legislative_election,Costa resigned; president announced dissolution; formal decree 15 January 2024
+Portugal,PT,parliamentary,2025-05-18,,1,2025-03-13,,0,https://en.wikipedia.org/wiki/2025_Portuguese_legislative_election,Government lost confidence vote 11 March 2025; president announced dissolution
+Portugal,PT,presidential,2016-01-24,,0,,1,0,https://en.wikipedia.org/wiki/2016_Portuguese_presidential_election,Won in first round; president_powerful=1 is contestable (dissolution and veto powers; no executive role)
+Portugal,PT,presidential,2021-01-24,,0,,1,0,https://en.wikipedia.org/wiki/2021_Portuguese_presidential_election,Won in first round; president_powerful=1 is contestable
+Romania,RO,parliamentary,2016-12-11,,0,,,0,https://en.wikipedia.org/wiki/2016_Romanian_parliamentary_election,Regular
+Romania,RO,parliamentary,2020-12-06,,0,,,0,https://en.wikipedia.org/wiki/2020_Romanian_parliamentary_election,Regular
+Romania,RO,parliamentary,2024-12-01,,0,,,0,https://en.wikipedia.org/wiki/2024_Romanian_parliamentary_election,Regular
+Romania,RO,presidential,2014-11-02,2014-11-16,0,,1,0,https://en.wikipedia.org/wiki/2014_Romanian_presidential_election,president_powerful=1 is contestable
+Romania,RO,presidential,2019-11-10,2019-11-24,0,,1,0,https://en.wikipedia.org/wiki/2019_Romanian_presidential_election,president_powerful=1 is contestable
+Romania,RO,presidential,2024-11-24,,0,,1,1,https://en.wikipedia.org/wiki/2024_Romanian_presidential_election,First round annulled by Constitutional Court on 6 December 2024; runoff scheduled for 8 December 2024 was not held
+Romania,RO,presidential,2025-05-04,2025-05-18,0,,1,1,https://en.wikipedia.org/wiki/2025_Romanian_presidential_election,Re-run of the annulled 2024 election
+Slovakia,SK,parliamentary,2016-03-05,,0,,,0,https://en.wikipedia.org/wiki/2016_Slovak_parliamentary_election,Regular; ParlGov records 2016-03-06 (Wikipedia: 5 March)
+Slovakia,SK,parliamentary,2020-02-29,,0,,,0,https://en.wikipedia.org/wiki/2020_Slovak_parliamentary_election,Regular
+Slovakia,SK,parliamentary,2023-09-30,,1,,,0,https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election,Government lost no-confidence vote 15 December 2022; constitution amended to allow early election; date of that decision not verified
+Slovakia,SK,presidential,2014-03-15,2014-03-29,0,,0,0,https://en.wikipedia.org/wiki/2014_Slovak_presidential_election,
+Slovakia,SK,presidential,2019-03-16,2019-03-30,0,,0,0,https://en.wikipedia.org/wiki/2019_Slovak_presidential_election,
+Slovakia,SK,presidential,2024-03-23,2024-04-06,0,,0,0,https://en.wikipedia.org/wiki/2024_Slovak_presidential_election,
+Slovenia,SI,parliamentary,2014-07-13,,1,2014-06-01,,0,https://en.wikipedia.org/wiki/2014_Slovenian_parliamentary_election,Bratusek government resigned May 2014; president announced dissolution (effective 2 June)
+Slovenia,SI,parliamentary,2018-06-03,,1,2018-04-14,,0,https://en.wikipedia.org/wiki/2018_Slovenian_parliamentary_election,Contestable: PM resigned 14 March 2018; president dissolved assembly; election only days or weeks before the regular date; ParlGov codes early=0
+Slovenia,SI,parliamentary,2022-04-24,,0,,,0,https://en.wikipedia.org/wiki/2022_Slovenian_parliamentary_election,Regular; ParlGov records 2022-04-22 (Wikipedia: 24 April)
+Slovenia,SI,presidential,2017-10-22,2017-11-12,0,,0,0,https://en.wikipedia.org/wiki/2017_Slovenian_presidential_election,
+Slovenia,SI,presidential,2022-10-23,2022-11-13,0,,0,0,https://en.wikipedia.org/wiki/2022_Slovenian_presidential_election,
+Spain,ES,parliamentary,2015-12-20,,0,,,0,https://en.wikipedia.org/wiki/2015_Spanish_general_election,Regular
+Spain,ES,parliamentary,2016-06-26,,1,2016-05-03,,0,https://en.wikipedia.org/wiki/2016_Spanish_general_election,Repeat election after failed government formation (Art. 99.5); date_called = dissolution decree
+Spain,ES,parliamentary,2019-04-28,,1,2019-03-04,,0,https://en.wikipedia.org/wiki/April_2019_Spanish_general_election,Snap election; date_called = election decree issued (dissolution effective 5 March); Sanchez's earlier public announcement date not verified
+Spain,ES,parliamentary,2019-11-10,,1,2019-09-24,,0,https://en.wikipedia.org/wiki/November_2019_Spanish_general_election,Repeat election after failed government formation (Art. 99.5); date_called = dissolution decree
+Spain,ES,parliamentary,2023-07-23,,1,2023-05-29,,0,https://en.wikipedia.org/wiki/2023_Spanish_general_election,Snap election announced after regional and local elections; latest possible date 10 December 2023; dissolved 30 May
+Sweden,SE,parliamentary,2014-09-14,,0,,,0,https://en.wikipedia.org/wiki/2014_Swedish_general_election,Regular
+Sweden,SE,parliamentary,2018-09-09,,0,,,0,https://en.wikipedia.org/wiki/2018_Swedish_general_election,Regular
+Sweden,SE,parliamentary,2022-09-11,,0,,,0,https://en.wikipedia.org/wiki/2022_Swedish_general_election,Regular
+United Kingdom,GB,parliamentary,2015-05-07,,0,,,0,https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election,Regular (fixed term)
+United Kingdom,GB,parliamentary,2017-06-08,,1,2017-04-18,,0,https://en.wikipedia.org/wiki/2017_United_Kingdom_general_election,May announced 18 April; Commons motion passed 19 April
+United Kingdom,GB,parliamentary,2019-12-12,,1,2019-10-31,,0,https://en.wikipedia.org/wiki/2019_United_Kingdom_general_election,date_called = royal assent to the Early Parliamentary General Election Act; Commons vote date not verified
+United Kingdom,GB,parliamentary,2024-07-04,,1,2024-05-22,,0,https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election,Contestable: latest possible date 28 January 2025; Sunak announced 22 May; dissolved 30 May; often treated as end-of-term
+Norway,NO,parliamentary,2017-09-11,,0,,,0,https://en.wikipedia.org/wiki/2017_Norwegian_parliamentary_election,Regular (fixed term)
+Norway,NO,parliamentary,2021-09-13,,0,,,0,https://en.wikipedia.org/wiki/2021_Norwegian_parliamentary_election,Regular (fixed term)
+Norway,NO,parliamentary,2025-09-08,,0,,,0,https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election,Regular (fixed term)

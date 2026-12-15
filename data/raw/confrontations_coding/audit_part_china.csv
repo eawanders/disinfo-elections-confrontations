@@ -1,0 +1,26 @@
+power,country,date_in_file,code,verdict,correct_date,days_off,independent_source_url,problem
+China,France,2024-07-03,EXP,CONFIRMED,,,https://www.rfa.org/cantonese/news/fr-spy-07032024121259.html,Minor: expulsion never announced by French govt; first public via Le Monde 3 Jul 2024 (RFA same day). Fits 'first public' only as press leak.
+China,Italy,2025-08-27,ATT,CONFIRMED,,,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a,"Minor: agency-level technical co-seal, not a ministerial statement"
+China,Spain,2025-08-27,ATT,CONFIRMED,,,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a,"Minor: agency-level technical co-seal, not a ministerial statement"
+China,Netherlands,2025-08-27,ATT,CONFIRMED,,,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a,"Minor: agency-level technical co-seal, not a ministerial statement"
+China,Germany,2025-08-27,ATT,CONFIRMED,,,https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a,Minor: description names only BSI; BND and BfV also co-sealed
+China,Netherlands,2022-11-01,EXP,CONFIRMED,,,https://www.voanews.com/a/netherlands-tells-china-to-close-police-stations-/6815747.html,
+China,United Kingdom,2023-06-06,EXP,CONFIRMED,,,https://www.reuters.com/world/uk/britain-says-china-has-closed-unofficial-police-stations-uk-2023-06-06/,"Weak check: Reuters title+URL date only (page blocked); FCDO demand date itself not established, 6 Jun is the parliamentary disclosure"
+China,United Kingdom,2021-07-19,ATT,CONFIRMED,,,https://en.wikipedia.org/wiki/2021_Microsoft_Exchange_Server_data_breach,Check via Wikipedia only (news sites blocked); APT40/APT31 detail not independently checked
+China,Germany,2022-04-15,BLK,NOT_FOUND,,,,"No independent source reached (search budget exhausted); row's own date is month_only with 15th imputed, so day-level date is unverified by construction"
+China,Netherlands,2024-09-06,BLK,CONFIRMED,,,https://en.wikipedia.org/wiki/ASML_Holding,"Check via Wikipedia + cited Reuters 2024-09-06 (not opened). Export-control rule, not a blocked deal; China not named; BLK is a stretch"
+China,Netherlands,2023-03-08,BLK,CONFIRMED,,,https://en.wikipedia.org/wiki/ASML_Holding,"MERGED EVENT: TikTok phone ban (21 Mar) folded in. Day only bounded by BBC report of 9 Mar 2023 (via Wikipedia); 8 Mar is coder recall, not verified to the day. Letter names neither China nor ASML"
+China,Estonia,2022-08-11,REC,CONFIRMED,,,https://www.bloomberg.com/news/articles/2022-08-11/baltic-states-abandon-eastern-european-cooperation-with-china,"Weak check: Bloomberg/Politico URLs dated 2022-08-11 seen via Wikipedia refs, pages not opened. REC code for a withdrawal is a stretch"
+China,Greece,2025-07-09,LEG,NOT_FOUND,,,,"No independent source reached (search budget exhausted, slug guessing not attempted). Arrest is police act; charges date (10 Jul) unverified"
+China,Lithuania,2024-11-29,EXP,CONFIRMED,,,https://en.wikipedia.org/wiki/China%E2%80%93Lithuania_relations,"Weak: Wikipedia only, which itself rests on the same LRT report"
+China,Germany,2026-05-20,LEG,NOT_FOUND,,,,"Not checked: web search and fetch budgets ran out. Two attempts (Wikipedia, Federal Prosecutor site) failed. Arrest is by police/prosecutor, arguably not a govt decision"
+China,United Kingdom,2021-03-22,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees with date; BAN for sanctions is borderline as noted
+China,United Kingdom,2020-01-28,BAN,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees with date and act (NSC decision)
+China,France,2022-01-20,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees (169-1 vote)
+China,United Kingdom,2021-02-04,BAN,RULE_VIOLATION,,,,"Act not re-checked (budget out). From row itself: CGTN licence revoked by Ofcom, an independent regulator acting alone, not govt; MERGED with unannounced MSS-officer expulsions reported via anonymous source, which have no dated public act. Split, or drop Ofcom part"
+China,Finland,2021-03-18,ATT,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees (Supo statement 18 Mar 2021). Supo is a national agency
+China,Germany,2022-11-09,BLK,NOT_FOUND,,,,"Not checked: web search and fetch budgets ran out. Auditor recall agrees (cabinet, 9 Nov 2022)"
+China,United Kingdom,2024-03-25,ATT,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees (Dowden statement 25 Mar 2024)
+China,Czech Republic,2021-01-15,BLK,NOT_FOUND,,,,"Not checked: web search and fetch budgets ran out. Date is month_only with 15th imputed, so not right to the day by construction"
+China,United Kingdom,2025-04-12,BLK,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. Auditor recall agrees (Saturday sitting 12 Apr 2025). BLK for a takeover of a Chinese-owned firm is borderline
+China,France,2020-08-03,REC,NOT_FOUND,,,,Not checked: web search and fetch budgets ran out. REC code for halting an extradition-treaty ratification is a stretch

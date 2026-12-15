@@ -1,0 +1,5 @@
+# Third-party raw data stays local (see data/README.md); our own coding files are tracked
+data/raw/*
+!data/raw/confrontations_coding/
+__pycache__/
+.DS_Store

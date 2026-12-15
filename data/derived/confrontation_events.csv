@@ -1,0 +1,446 @@
+power,country,date,n_acts,codes,wave,any_wave,parliament_only,first_act_month_only,all_search_only,all_regulator,any_borderline,description,list
+China,Austria,2021-04-21,1,REC,,0,1,0,0,0,1,"Nationalrat unanimously adopts resolution 170/E on the situation of the Uyghurs, asking the Foreign Minister to have hum",main
+China,Belgium,2019-10-30,1,EXP,,0,0,0,0,0,1,"Belgium bars Song Xinning, former director of the VUB Confucius Institute, accused by State Security of recruiting for C",main
+China,Belgium,2021-06-15,1,REC,,0,1,0,0,0,0,"Chamber of Representatives foreign affairs committee adopts a resolution recognising crimes against humanity and a ""seri",main
+China,Belgium,2022-07-18,1,ATT,,0,0,0,0,0,0,"Foreign Minister declaration on behalf of the government attributes intrusions into the FPS Interior (APT27, APT30, APT3",main
+China,Belgium,2023-03-10,1,BAN,,0,0,0,0,0,1,Federal government bans TikTok from federal government work devices.,main
+China,Belgium,2026-07-15,1,LEG,,0,0,1,1,0,1,Belgian authorities arrest a Canadian former NATO intern on suspicion of espionage; investigators reportedly suspect he ,main
+China,Belgium,2026-09-07,1,LEG,,0,0,0,0,0,0,Belgian authorities arrest a Chinese national suspected of semiconductor-technology espionage.,main
+China,Czech Republic,2018-12-17,1,BAN,,0,0,0,0,0,0,Cyber security agency NUKIB issues a formal warning that Huawei and ZTE hardware and software pose a security threat; op,main
+China,Czech Republic,2020-08-30,1,REC,,0,1,0,0,0,0,Senate President Miloš Vystrčil arrives in Taiwan with a 90-member delegation and addresses the Legislative Yuan.,main
+China,Czech Republic,2021-01-27,1,BLK,,0,0,0,0,0,0,Government excludes Chinese bidders (CGN) from the Dukovany nuclear reactor tender on security grounds.,main
+China,Czech Republic,2021-06-10,1,REC,,0,1,0,0,0,0,Senate passes 38-0 a motion declaring China's treatment of Uyghurs genocide and crimes against humanity and calling for ,main
+China,Czech Republic,2023-03-25,1,REC,,0,1,0,0,0,0,Chamber of Deputies Speaker Markéta Pekarová Adamová arrives in Taiwan with a 150-member delegation.,main
+China,Czech Republic,2025-05-28,1,ATT,,0,0,0,0,0,0,Czech government attributes a cyber campaign against the Foreign Ministry to China (APT31 / Ministry of State Security) ,main
+China,Czech Republic,2025-07-27,1,REC,,0,0,0,0,0,0,President Petr Pavel meets the Dalai Lama in India.,main
+China,Czech Republic,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,Czech agencies co-seal the joint advisory attributing a global telecoms intrusion campaign to three named China-based co,main
+China,Czech Republic,2026-01-23,1,LEG,,0,0,0,0,0,0,"Police and BIS detain Yang Yiming, Prague correspondent of Guangming Daily, as a suspected Chinese intelligence agent; f",main
+China,Denmark,2018-09-10,1,BLK,,0,0,0,0,0,1,Danish government objects on security grounds to China Communications Construction Company's bid for Greenland airport p,main
+China,Denmark,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,1,Denmark's Defence Ministry issues a national statement supporting the allied attribution of the Microsoft Exchange compr,main
+China,Estonia,2021-03-19,1,LEG,,0,0,0,0,0,0,Conviction of marine scientist Tarmo Kõuts for spying for Chinese military intelligence is made public (three-year sente,main
+China,Estonia,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,1,Estonia's Foreign Ministry issues a national statement supporting the allied attribution of the Microsoft Exchange compr,main
+China,Estonia,2022-08-11,1,REC,16+1_exit_Aug2022,1,0,0,0,0,0,Estonia announces its withdrawal from the 16+1 China-CEEC cooperation format.,main
+China,Estonia,2023-11-02,1,REC,,0,0,0,1,0,0,Cabinet revises its Taiwan policy to allow a Taipei non-diplomatic economic or cultural representation in Tallinn; annou,main
+China,Finland,2020-10-16,1,REC,HK_extradition_2020,1,0,0,0,0,0,President Niinistö approves Justice Minister Henriksson's proposal to suspend application of the Finland-Hong Kong extra,main
+China,Finland,2021-03-18,1,ATT,,0,0,0,0,0,0,Security and Intelligence Service (Supo) identifies APT31 as responsible for the hack of the Finnish Parliament.,main
+China,Finland,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,1,Finland's Foreign Ministry issues a national statement supporting the allied attribution of the Microsoft Exchange compr,main
+China,Finland,2024-03-26,1,ATT,APT31_Mar2024,1,0,0,0,0,0,Finnish police confirm that APT31 was behind the 2021 breach of the Parliament.,main
+China,Finland,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,Finnish Security and Intelligence Service co-seals the joint advisory attributing a global telecoms intrusion campaign t,main
+China,France,2018-05-25,1,LEG,,0,0,0,0,0,1,Defence Minister Parly confirms that two former DGSE officers were charged (Dec 2017) with treason for passing informati,main
+China,France,2020-07-06,3,BAN+LEG+REC,HK_extradition_2020,1,0,0,0,0,1,"Cybersecurity agency ANSSI tells operators that Huawei 5G equipment licences will not be renewed, a de facto phase-out b | Paris special court convicts two former DGSE officers (Henri M. and Pierre-Marie H.) of treason for passing information  | France halts ratification of its 2017 extradition agreement with Hong Kong.",main
+China,France,2022-01-20,1,REC,,0,1,0,0,0,0,National Assembly adopts (169-1) a non-binding resolution calling China's treatment of Uyghurs genocide.,main
+China,France,2024-07-03,1,EXP,,0,0,0,0,0,0,France asks the head of the Ministry of State Security station in Paris and a second Chinese intelligence officer to lea,main
+China,France,2026-02-04,1,LEG,,0,0,0,0,0,0,"Paris prosecutors announce the arrest of four people, including two Chinese nationals, on suspicion of spying (intercept",main
+China,France,2026-06-18,1,EXP,,0,0,0,0,0,0,"French counter-intelligence reported to have dismantled nine clandestine Chinese Ministry of Public Security ""police sta",main
+China,Germany,2016-10-24,1,BLK,,0,0,0,0,0,0,Economy Ministry withdraws its clearance certificate for Fujian Grand Chip's takeover of Aixtron and reopens the review.,main
+China,Germany,2017-12-11,1,ATT,,0,0,0,0,0,0,Federal Office for the Protection of the Constitution (BfV) publicly attributes a LinkedIn recruitment campaign that tar,main
+China,Germany,2018-07-27,1,BLK,,0,0,0,1,0,0,State bank KfW takes a 20% stake in grid operator 50Hertz to keep out State Grid Corporation of China. On 1 Aug 2018 the,main
+China,Germany,2018-12-21,1,ATT,APT10_Dec2018,1,0,0,1,0,1,German government spokeswoman says Berlin has great trust in the attribution of APT10 to Chinese government institutions,main
+China,Germany,2020-07-31,1,REC,HK_extradition_2020,1,0,0,0,0,0,Germany suspends its extradition treaty with Hong Kong (Foreign Minister Maas).,main
+China,Germany,2020-12-02,1,BLK,,0,0,0,0,0,0,"Federal government approves a veto of the takeover of satellite/radar firm IMST by Addsino, a subsidiary of China Aerosp",main
+China,Germany,2022-04-27,1,BLK,,0,0,0,0,0,0,Federal government blocks the acquisition of medical-device maker Heyer Medical by Chinese group Aeonmed.,main
+China,Germany,2022-11-09,1,BLK,,0,0,0,0,0,0,Cabinet blocks the sale of Elmos's Dortmund chip fab to Silex (Sai Microelectronics) and Chinese investment in ERS Elect,main
+China,Germany,2023-03-21,1,REC,,0,0,0,0,0,0,"Education Minister Bettina Stark-Watzinger visits Taiwan, the first German federal minister to do so in 26 years.",main
+China,Germany,2023-09-14,1,BLK,,0,0,0,0,0,0,Germany blocks Shanghai Spacecom Satellite Technology from completing its takeover of satellite start-up KLEO Connect.,main
+China,Germany,2024-04-22,1,LEG,,0,0,0,0,0,0,"Federal prosecutor announces the arrest of three Germans (Herwig F., Ina F., Thomas R.) for spying for China's MSS; on 2",main
+China,Germany,2024-07-03,2,ATT+BLK,APT40_Jul2024,1,0,0,0,0,0,Cabinet blocks the sale of MAN Energy Solutions' gas turbine business to a China State Shipbuilding subsidiary. Within 3 | German BND (and BfV) co-issue the advisory attributing APT40 activity to the Chinese Ministry of State Security.,main
+China,Germany,2024-10-01,1,LEG,,0,0,0,0,0,0,Federal prosecutor announces the arrest in Leipzig of Chinese national Yaqi X. for passing arms-transport information to,main
+China,Germany,2025-01-09,1,LEG,,0,0,0,0,0,0,Federal prosecutors indict three people arrested in April 2024 for gathering military technology information for China's,main
+China,Germany,2025-04-29,1,LEG,,0,0,0,0,0,0,"Federal prosecutors charge Jian Guo, former aide to MEP Krah, with spying for China.",main
+China,Germany,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,German BSI co-seals the joint advisory attributing a global telecoms intrusion campaign to three named China-based compa,main
+China,Germany,2025-09-30,1,LEG,,0,0,0,0,0,0,"Jian Guo, former aide to MEP Krah, convicted of spying for China and given a prison sentence.",main
+China,Germany,2026-05-20,1,LEG,,0,0,0,0,0,0,Police arrest a married couple (Xuejun C. and Hua S.) in Munich accused of spying for China on aerospace and AI research,main
+China,Greece,2025-07-09,1,LEG,,0,0,0,0,0,0,Four Chinese nationals arrested at Tanagra for photographing Rafale jets and Hellenic Aerospace Industry facilities; esp,main
+China,Greece,2026-02-05,1,LEG,,0,0,0,0,0,0,Hellenic National Defence General Staff announces the arrest of an air force colonel for leaking classified information ,main
+China,Ireland,2020-10-20,1,REC,HK_extradition_2020,1,0,0,0,0,0,Foreign Minister Coveney confirms in a Dáil answer that the government has suspended Ireland's extradition agreement wit,main
+China,Ireland,2022-10-26,1,EXP,,0,0,0,0,0,0,"Department of Foreign Affairs tells the Chinese embassy that the ""Fuzhou Police Overseas Service Station"" in Dublin must",main
+China,Italy,2020-10-23,1,BLK,,0,0,0,0,0,0,Government uses golden power to veto Fastweb's 5G core-network supply deal with Huawei.,main
+China,Italy,2021-04-09,1,BLK,,0,0,0,0,0,0,Draghi government uses golden power to block Shenzhen Investment Holdings' acquisition of semiconductor-equipment maker ,main
+China,Italy,2021-11-23,1,BLK,,0,0,0,0,0,0,Government blocks the joint venture of Applied Materials' Italian screen-printing unit with Zhejiang Jingsheng Mechanica,main
+China,Italy,2022-06-07,1,BLK,,0,0,0,0,0,0,Government uses golden power to block Robox from transferring technology (licensing source code) to Chinese shareholder ,main
+China,Italy,2023-06-16,1,BLK,,0,0,0,1,0,0,Government uses golden power to limit Sinochem's governance rights in Pirelli (shareholder-pact renewal).,main
+China,Italy,2023-12-06,1,REC,,0,0,0,0,0,0,Italy formally notifies China that it is withdrawing from the Belt and Road memorandum.,main
+China,Italy,2025-07-08,1,LEG,,0,0,0,0,0,1,Italian police arrest Chinese national Xu Zewei at Milan on a US warrant for Hafnium/Silk Typhoon hacking linked to the ,main
+China,Italy,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,"Italian intelligence agencies (AISE, AISI) co-seal the joint advisory attributing a global telecoms intrusion campaign t",main
+China,Italy,2026-03-07,1,EXP,,0,0,0,0,0,1,Interior Ministry orders the expulsion of eight Chinese nationals suspected of spying on dissidents for the Chinese gove,main
+China,Italy,2026-04-11,1,BLK,,0,0,0,0,0,0,Government again uses golden power on Pirelli to limit Sinochem (34% shareholder): Sinochem may nominate only three of f,main
+China,Latvia,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,1,Latvia's Foreign Ministry issues a national statement supporting the allied attribution of the Microsoft Exchange compro,main
+China,Latvia,2022-08-11,1,REC,16+1_exit_Aug2022,1,0,0,0,0,0,Latvia announces its withdrawal from the 16+1 China-CEEC cooperation format.,main
+China,Lithuania,2021-02-17,1,BAN,,0,0,0,0,0,0,Government national-security commission blocks Nuctech from supplying baggage-scanning equipment to Lithuanian airports.,main
+China,Lithuania,2021-05-20,1,REC,,0,1,0,0,0,0,Seimas adopts a resolution calling China's treatment of Uyghurs genocide and urging repeal of the Hong Kong security law,main
+China,Lithuania,2021-07-19,2,ATT+REC,MSExchange_Jul2021,1,0,0,0,0,1,"Lithuania's Ministry of National Defence issues a national statement supporting the allied attribution of the Microsoft  | Lithuania and Taiwan announce that a ""Taiwanese Representative Office"" will open in Vilnius.",main
+China,Lithuania,2021-11-18,1,REC,,0,0,0,0,0,0,The Taiwanese Representative Office in Lithuania opens in Vilnius.,main
+China,Lithuania,2024-11-29,1,EXP,,0,0,0,0,0,0,"Foreign Ministry declares three staff of the Chinese diplomatic mission personae non gratae, giving them a week to leave",main
+China,Netherlands,2020-10-15,1,REC,HK_extradition_2020,1,0,0,0,0,0,Foreign Minister Blok tells parliament in a written reply that the government will suspend the Netherlands-Hong Kong sur,main
+China,Netherlands,2021-02-25,1,REC,,0,1,0,0,0,0,"House of Representatives passes a non-binding motion saying China's treatment of Uyghurs amounts to genocide, the first ",main
+China,Netherlands,2022-11-01,1,EXP,,0,0,0,0,0,0,"Foreign Minister Hoekstra announces that the Chinese ""police service stations"" in Amsterdam and Rotterdam are illegal an",main
+China,Netherlands,2023-03-08,2,BAN+BLK,,0,0,0,1,0,0,Trade Minister Schreinemacher's letter to parliament announces national export controls on advanced DUV lithography (ASM | Government bans apps from countries with offensive cyber programmes against the Netherlands (TikTok) on government phone,main
+China,Netherlands,2024-01-01,1,BLK,,0,0,0,0,0,0,Dutch government partially revokes ASML's export licence for NXT:2050i and NXT:2100i systems to China.,main
+China,Netherlands,2024-02-06,1,ATT,,0,0,0,0,0,0,"Military (MIVD) and general (AIVD) intelligence services publicly attribute the ""Coathanger"" intrusion into a Defence Mi",main
+China,Netherlands,2024-09-06,1,BLK,,0,0,0,0,0,0,Trade Minister Klever expands national export controls to older DUV immersion systems (NXT:1970i/1980i).,main
+China,Netherlands,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,Dutch intelligence services (MIVD/AIVD) co-seal the joint advisory attributing a global telecoms intrusion campaign to t,main
+China,Netherlands,2025-10-12,1,BLK,,0,0,0,0,0,0,Ministry of Economic Affairs announces it has taken control of the governance of Chinese-owned chipmaker Nexperia under ,main
+China,Norway,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,0,Norwegian government states that the March 2021 cyber attack on the Storting email system was carried out from China.,main
+China,Norway,2024-07-01,1,LEG,,0,0,0,0,0,0,Police Security Service arrests a Norwegian man on suspicion of attempting to spy for China. Same days: the government b,main
+China,Norway,2026-05-07,1,LEG,,0,0,0,0,0,0,Police Security Service arrests a Chinese national on suspicion of trying to obtain satellite data illegally.,main
+China,Poland,2019-01-11,1,LEG,,0,0,0,0,0,0,Internal Security Agency announces the arrest of Huawei sales director Wang Weijing and a former Polish security officer,main
+China,Poland,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,Polish military counter-intelligence and foreign intelligence co-seal the joint advisory attributing a global telecoms i,main
+China,Portugal,2023-05-23,1,BAN,,0,0,0,0,0,1,"Cybersecurity council (CSSC) deliberation excludes ""high-risk"" suppliers from outside the EU, NATO and OECD from 5G netw",main
+China,Romania,2020-01-24,1,BLK,,0,0,0,0,0,0,Orban government decides to abandon the Cernavodă units 3-4 deal with China General Nuclear.,main
+China,Romania,2021-02-01,1,BAN,,0,0,0,0,0,0,Government approves a memorandum barring companies from non-EU countries without trade agreements (aimed at China) from ,main
+China,Romania,2021-04-15,1,BAN,,0,0,0,0,0,0,Government approves the 5G security law designed to exclude Huawei from future networks.,main
+China,Slovakia,2016-10-16,1,REC,,0,0,0,0,0,0,President Andrej Kiska meets the Dalai Lama over lunch in Bratislava (described as private).,main
+China,Slovenia,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,1,Slovenia's Foreign Ministry issues a national statement supporting the allied attribution of the Microsoft Exchange comp,main
+China,Slovenia,2023-06-22,1,BAN,,0,0,0,0,0,1,"Government amends its 2020 decision on 5G risk-reduction measures, citing the European Commission recommendation that Hu",main
+China,Spain,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,Spain's National Intelligence Centre (CNI) co-seals the joint advisory attributing a global telecoms intrusion campaign ,main
+China,Sweden,2018-04-11,1,LEG,,0,0,0,0,0,0,Prosecutors charge Dorjee Gyantsan with spying on Tibetan refugees for China.,main
+China,Sweden,2019-11-15,1,REC,,0,0,0,0,0,0,Culture Minister Amanda Lind attends the award of Swedish PEN's Tucholsky Prize to detained publisher Gui Minhai despite,main
+China,Sweden,2020-10-20,1,BAN,,0,0,0,0,1,0,"Telecom regulator PTS bars Huawei and ZTE equipment from new 5G networks and orders removal from core functions by 2025,",main
+China,Sweden,2024-04-08,1,EXP,,0,0,0,0,0,0,"Government confirms the deportation, with a lifetime re-entry ban, of Chinese journalist Chen Xuefei Axelsson as a threa",main
+China,United Kingdom,2018-04-16,1,BAN,,0,0,0,0,0,0,National Cyber Security Centre advises UK telecoms operators that the national security risks of using ZTE equipment or ,main
+China,United Kingdom,2018-12-20,1,ATT,APT10_Dec2018,1,0,0,0,0,0,"UK government attributes the APT10 ""Cloud Hopper"" campaign against managed service providers to China's Ministry of Stat",main
+China,United Kingdom,2020-01-28,1,BAN,,0,0,0,1,0,0,UK excludes Huawei from core and sensitive parts of 5G networks and caps its share of the access network at 35%.,main
+China,United Kingdom,2020-07-14,2,BAN+REC,HK_extradition_2020,1,0,0,0,0,0,"UK bans new Huawei 5G equipment purchases from end-2020 and orders removal of all Huawei 5G kit by 2027 (announced by Cu | UK suspends its extradition treaty with Hong Kong ""immediately and indefinitely"" and extends the China arms embargo to H",main
+China,United Kingdom,2021-02-04,1,BAN,,0,0,0,0,1,0,Ofcom revokes the UK broadcast licence of CGTN (Star China Media). Same day/next day press reports that the UK had expel,main
+China,United Kingdom,2021-03-22,1,BAN,Xinjiang_sanctions_Mar2021,1,0,0,0,0,1,UK imposes asset freezes and travel bans on four Xinjiang officials and the XPCC Public Security Bureau.,main
+China,United Kingdom,2021-04-22,1,REC,,0,1,0,0,0,0,House of Commons passes a non-binding motion declaring that Uyghurs in Xinjiang are suffering genocide and crimes agains,main
+China,United Kingdom,2021-07-19,1,ATT,MSExchange_Jul2021,1,0,0,0,0,0,UK attributes the Microsoft Exchange Server compromise to Chinese state-backed actors and attributes APT40 and APT31 act,main
+China,United Kingdom,2022-01-13,1,ATT,,0,0,0,0,0,0,MI5 issues an interference alert to Parliament naming Christine Lee as engaged in political interference on behalf of th,main
+China,United Kingdom,2022-07-20,1,BLK,,0,0,0,1,0,0,First block under the National Security and Investment Act: Business Secretary prohibits Beijing Infinite Vision Technol,main
+China,United Kingdom,2022-11-16,1,BLK,,0,0,0,0,0,0,Government orders Nexperia (Wingtech) to divest 86% of Newport Wafer Fab. Also within 30 days: ban on Chinese-made surve,main
+China,United Kingdom,2022-12-19,1,BLK,,0,0,0,0,0,0,Final order prevents SiLight (Shanghai) Semiconductors from acquiring HiLight Research.,main
+China,United Kingdom,2023-06-06,1,EXP,,0,0,0,0,0,0,"Security Minister Tugendhat tells Parliament that the FCDO told the Chinese embassy that ""police service station"" functi",main
+China,United Kingdom,2024-03-25,2,ATT+LEG,APT31_Mar2024,1,0,0,0,0,0,UK attributes the Electoral Commission compromise and reconnaissance against parliamentarians to Chinese state-affiliate | Christopher Cash (parliamentary researcher) and Christopher Berry charged under the Official Secrets Act with spying for,main
+China,United Kingdom,2024-07-09,1,ATT,APT40_Jul2024,1,0,0,0,0,0,UK NCSC co-issues an advisory attributing APT40 activity to the Chinese Ministry of State Security.,main
+China,United Kingdom,2025-04-12,1,BLK,,0,0,0,0,0,1,Parliament passes emergency legislation in a Saturday sitting letting the government take control of British Steel's Scu,main
+China,United Kingdom,2025-08-27,1,ATT,SaltTyphoon_Aug2025,1,0,0,0,0,0,"UK NCSC and partners attribute a global telecoms intrusion campaign (overlapping ""Salt Typhoon"") to three named China-ba",main
+China,United Kingdom,2025-11-18,1,ATT,,0,0,0,0,0,0,MI5 espionage alert to Parliament on Chinese intelligence officers recruiting via LinkedIn; Security Minister calls it a,main
+China,United Kingdom,2026-03-04,1,LEG,,0,0,0,0,0,0,Metropolitan Police arrest three men under the National Security Act 2023 on suspicion of assisting Chinese intelligence,main
+China,United Kingdom,2026-05-07,1,LEG,,0,0,0,0,0,0,"Chi Leung ""Peter"" Wai and Chung Biu ""Bill"" Yuen (Hong Kong trade office manager) convicted of assisting Hong Kong/Chines",main
+China,United Kingdom,2026-06-25,1,BLK,,0,0,0,0,0,0,Final order under the NSI Act on the acquisition of TTG Global Solutions Group by Shenzhen HYT Science & Technology (Hyt,main
+China,United Kingdom,2026-09-30,1,ATT,,0,0,0,0,0,0,MI5 issues a public espionage alert naming the China General Technology Research Institute as tied to the Ministry of St,main
+Russia,Austria,2018-11-09,1,LEG,,0,0,0,0,0,0,Chancellor Kurz and the defence minister announce that a retired army colonel is suspected of having spied for Russia fo,main
+Russia,Austria,2020-08-24,1,EXP,,0,0,0,0,0,0,Austria expels a Russian diplomat over industrial espionage (first such expulsion by Austria).,main
+Russia,Austria,2022-04-07,1,EXP,invasion_2022,1,0,0,0,0,0,Austria expels 4 Russian diplomats for behaviour incompatible with their diplomatic status.,main
+Russia,Austria,2023-02-02,1,EXP,,0,0,0,0,0,0,"Foreign Ministry orders 4 Russian diplomats (2 at the embassy, 2 at the UN mission in Vienna) to leave.",main
+Russia,Austria,2024-03-13,2,EXP+LEG,,0,0,0,0,0,0,Foreign Ministry declares 2 Russian embassy diplomats personae non gratae (to leave by 19 March). On 29 March former int | Authorities arrest former BVT intelligence officer Egisto Ott on suspicion of spying for Russia (phone data of senior in,main
+Russia,Austria,2025-08-29,1,LEG,,0,0,0,0,0,0,Vienna prosecutors bring a criminal case (indictment) against Egisto Ott for corruption and spying for Russia.,main
+Russia,Austria,2025-09-30,1,EXP,,0,0,0,0,0,0,Austria expels a Russian diplomat suspected of obtaining company secrets from oil company OMV.,main
+Russia,Austria,2026-05-03,2,EXP+LEG,,0,0,0,0,0,0,"Austria expels 3 members of the Russian embassy over suspected signals intelligence (satellite dishes on Russian diploma | Vienna court convicts Egisto Ott of spying for Russia (helping Russia hunt opponents, selling state laptops and phones a",main
+Russia,Belgium,2018-03-27,1,EXP,skripal_2018,1,0,0,0,0,0,Belgian government decides to expel one Russian diplomat over the Salisbury attack.,main
+Russia,Belgium,2022-03-29,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Wilmes announces the expulsion of 21 Russian diplomats from the Brussels embassy and Antwerp consulate ,main
+Russia,Belgium,2023-03-09,1,REC,,0,1,0,0,0,0,Chamber of Representatives adopts a resolution recognising the Holodomor as genocide.,main
+Russia,Belgium,2026-02-28,1,BAN,,0,0,0,0,0,1,"Belgian special forces, with French helicopter support, seize the suspected Russian shadow-fleet tanker Ethera in the Be",main
+Russia,Bulgaria,2015-09-08,1,BAN,,0,0,0,0,0,0,Foreign Ministry announces it has refused overflight permits for Russian military transport aircraft bound for Syria (1-,main
+Russia,Bulgaria,2019-09-10,2,BAN+LEG,,0,0,0,0,0,0,"Prosecutors charge Nikolai Malinov, head of the National Russophile Movement, with spying for Russia; chief prosecutor a | Bulgaria bans entry to Konstantin Malofeev.",main
+Russia,Bulgaria,2019-10-28,2,BAN+EXP,,0,0,0,0,0,0,Prosecutors announce espionage investigation of a first secretary at the Russian embassy; foreign ministry asks Russia t | Bulgaria refuses a visa to the incoming Russian defence attache.,main
+Russia,Bulgaria,2020-01-23,1,EXP,,0,0,0,0,0,0,Prosecutors charge three Russians in absentia with attempted murder of arms dealer Emilian Gebrev (2015 poisoning) on 23,main
+Russia,Bulgaria,2020-09-23,1,EXP,,0,0,0,0,0,0,Foreign ministry expels 2 Russian diplomats (trade mission) accused by prosecutors of seeking classified military-modern,main
+Russia,Bulgaria,2020-12-18,1,EXP,,0,0,0,0,0,0,Foreign ministry gives Russia's military attache 72 hours to leave over espionage.,main
+Russia,Bulgaria,2021-03-19,1,EXP,,0,0,0,0,0,0,"Prosecutors announce arrest of six people, including defence-ministry officials, in a spy ring working for Russia (19 Ma",main
+Russia,Bulgaria,2021-04-28,1,EXP,vrbetice_2021,1,0,0,0,0,0,"Prosecutors announce probable link between six Russians (GRU) and four arms-depot explosions in Bulgaria 2011-2020, the ",main
+Russia,Bulgaria,2022-03-02,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry expels 2 Russian diplomats for espionage (2 Mar); 10 more declared personae non gratae on 18 Mar; a fir,main
+Russia,Bulgaria,2022-06-28,1,EXP,,0,0,0,0,0,0,PM Petkov and foreign ministry announce expulsion of 70 Russian diplomatic and technical staff (to leave by 3 Jul) and a,main
+Russia,Bulgaria,2023-02-01,1,REC,,0,1,0,0,0,0,National Assembly adopts resolution recognising the Holodomor as genocide (134-26).,main
+Russia,Bulgaria,2023-07-21,1,BLK,,0,1,0,0,0,0,National Assembly votes (144 of 240) to terminate Lukoil's 35-year concession of the Rosenets oil terminal near Burgas.,main
+Russia,Bulgaria,2023-09-21,1,BAN,,0,0,0,0,0,0,"State Agency for National Security (DANS) expels Archimandrite Vassian, head of the Russian Orthodox Church representati",main
+Russia,Bulgaria,2024-01-30,1,LEG,,0,0,0,0,0,0,Sofia City Prosecutor's Office issues European Arrest Warrants for six Russian nationals charged with terrorism over exp,main
+Russia,Bulgaria,2025-11-07,1,BAN,,0,1,0,0,0,1,National Assembly passes fast-track law placing Lukoil's Neftochim Burgas refinery under a state-appointed special manag,main
+Russia,Croatia,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Croatia expels 1 Russian diplomat in solidarity with the UK over the Skripal poisoning.,main
+Russia,Croatia,2022-04-11,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry orders 18 Russian diplomats and 6 administrative staff to leave Croatia over Russia's aggression agains,main
+Russia,Croatia,2023-06-28,1,REC,,0,1,0,0,0,0,Sabor unanimously adopts declaration recognising the Holodomor as genocide (government backed the motion on 15 Jun 2023),main
+Russia,Cyprus,2022-03-05,1,BAN,,0,0,0,0,0,1,"Cyprus denies Russian navy ships access to its ports, scrapping the arrangement with Moscow on naval port calls.",main
+Russia,Cyprus,2026-11-22,1,EXP,,0,0,0,0,0,1,Cypriot officials confirm (to Politico and Ant1) that Cyprus expelled two Russian diplomats suspected of espionage after,main
+Russia,Czech Republic,2018-03-26,1,EXP,skripal_2018,1,0,0,1,0,0,Czech Republic expels 3 Russian diplomats (PM Babis: undeclared intelligence officers) in solidarity with UK over Skripa,main
+Russia,Czech Republic,2020-06-05,1,EXP,,0,0,0,0,0,0,PM Babis and FM Petricek announce expulsion of 2 Russian embassy staff over the fabricated ricin-plot report sent to Cze,main
+Russia,Czech Republic,2021-04-17,1,EXP,vrbetice_2021,1,0,0,0,0,0,PM Babis attributes the 2014 Vrbetice ammunition-depot explosions to GRU unit 29155 and expels 18 Russian embassy staff;,main
+Russia,Czech Republic,2022-02-24,1,EXP,invasion_2022,1,0,0,0,0,0,PM Fiala announces withdrawal of consent for Russian consulates-general in Brno and Karlovy Vary and a stop to visa appl,main
+Russia,Czech Republic,2022-04-06,1,REC,,0,1,0,0,0,0,Chamber of Deputies unanimously recognises the Holodomor as genocide (Senate followed 14 Dec 2022).,main
+Russia,Czech Republic,2022-10-12,1,BAN,entry_ban_2022,1,0,0,0,0,0,"Government approves ban on entry of Russian citizens holding Schengen visas for tourism, sport or culture issued by any ",main
+Russia,Czech Republic,2022-11-15,1,REC,,0,1,0,0,0,0,Chamber of Deputies adopts resolution designating the current Russian regime as terrorist (129-14).,main
+Russia,Czech Republic,2023-04-26,1,BAN,,0,0,0,0,0,1,"Government places Patriarch Kirill as first name on the new Czech national sanctions list (entry ban, asset freeze).",main
+Russia,Czech Republic,2023-11-15,1,BAN,,0,0,0,0,0,0,Government puts Goszagransobstvennost (Russian state enterprise managing state property abroad) on the national sanction,main
+Russia,Czech Republic,2024-03-27,1,BAN,,0,0,0,0,0,1,"Government sanctions Viktor Medvedchuk, Artem Marchevskyi and the Prague-based Voice of Europe after BIS uncovered a Rus",main
+Russia,Czech Republic,2024-05-03,1,ATT,apt28_2024,1,0,0,0,0,0,"Foreign Ministry formally attributes cyberattacks on Czech institutions (Outlook vulnerability, since 2023) to APT28 of ",main
+Russia,Czech Republic,2024-06-10,1,ATT,,0,0,0,1,0,1,After a National Security Council meeting PM Fiala says the foiled arson attack on Prague city buses (suspect arrested 8,main
+Russia,Czech Republic,2025-01-22,1,BAN,,0,0,0,0,0,0,"Parliament completes passage (Senate, 22 Jan; president signed 6 Feb 2025) of Lex Ukraine amendment suspending grants of",main
+Russia,Czech Republic,2025-04-02,1,BAN,,0,0,0,0,0,1,"Government adds GRU officer Alexei Shavrov and Belarusian journalist Natalia Sudliankova, described as a key GRU collabo",main
+Russia,Czech Republic,2025-09-30,1,BAN,,0,0,0,0,0,0,Government bans entry at international airports for holders of Russian diplomatic and service passports who lack Czech a,main
+Russia,Denmark,2017-04-23,1,ATT,,0,0,0,1,0,0,Defence Minister Claus Hjort Frederiksen (to Berlingske) and the Centre for Cyber Security report attribute the 2015-16 ,main
+Russia,Denmark,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Denmark expels 2 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Denmark,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Kofod announces the expulsion of 15 Russian intelligence officers working under diplomatic cover.,main
+Russia,Denmark,2023-09-01,1,EXP,,0,0,0,0,0,0,Foreign Ministry orders Russia to cut its Copenhagen embassy to 5 diplomats and 20 administrative/technical staff by 29 ,main
+Russia,Denmark,2024-06-11,1,LEG,,0,0,0,0,0,0,Danish authorities announce the arrest of a Russian national suspected of espionage.,main
+Russia,Denmark,2025-12-18,1,ATT,,0,0,0,0,0,0,Danish Defence Intelligence Service formally attributes to Russia a 2024 cyberattack on a water utility and DDoS attacks,main
+Russia,Denmark,2026-11-20,1,EXP,,0,0,0,0,0,0,"Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper ""Kyivstoner"" (PET arrests); Foreign Minister Rasmu",main
+Russia,Estonia,2016-02-23,1,LEG,,0,0,0,0,0,0,"State Prosecutor's Office reports three men convicted of spying for Russian services: Maxim Gruzdev (4 years, mid-Feb 20",main
+Russia,Estonia,2017-05-26,1,EXP,,0,0,0,0,0,0,Foreign Ministry expels two Russian consuls: Narva consul general Dmitry Kazennov and consul Andrey Surgaev.,main
+Russia,Estonia,2017-11-07,1,LEG,,0,0,0,0,0,0,"Prosecutor General's Office announces detention (4 Nov, Narva) of Russian citizen Alexei Vasilyev as a suspected FSB age",main
+Russia,Estonia,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Foreign Minister Mikser announces expulsion of the Russian defence attache over the Salisbury attack.,main
+Russia,Estonia,2018-09-05,1,LEG,,0,0,0,0,0,0,State Prosecutor's Office and Internal Security Service announce arrest of army major Deniss Metsavas and his father Pjo,main
+Russia,Estonia,2019-12-15,1,BAN,,0,0,1,0,0,1,Police and Border Guard Board warns Sputnik Estonia staff of criminal liability under sanctions on Rossiya Segodnya's di,main
+Russia,Estonia,2021-02-15,1,EXP,,0,0,1,0,0,0,Estonia declares one Russian embassy diplomat (culture and education) persona non grata; Russia retaliates on 18 Feb 202,main
+Russia,Estonia,2021-04-23,1,EXP,vrbetice_2021,1,0,0,0,0,0,Estonia expels one Russian embassy employee in solidarity with the Czech Republic over Vrbetice.,main
+Russia,Estonia,2021-07-15,1,EXP,,0,0,0,0,0,0,Foreign Ministry declares one Russian embassy diplomat unwelcome in response to Russia's expulsion of Estonian consul Ma,main
+Russia,Estonia,2022-02-25,2,BAN+EXP,invasion_2022,1,0,0,0,0,0,"Regulator TTJA orders telecoms to stop carrying RTR Planeta, NTV Mir, Rossiya 24, TV Centre International (and Belarus 2 | Foreign Ministry declares three Russian embassy staff personae non gratae; on 5 Apr 2022 expels 14 consular staff and cl",main
+Russia,Estonia,2022-04-21,1,REC,genocide_rec_2022,1,1,0,0,0,0,Riigikogu adopts statement recognising Russia's actions in Ukraine as genocide (same day as Latvia's Saeima).,main
+Russia,Estonia,2022-08-11,3,BAN+REC,entry_ban_2022,1,0,0,0,0,0,"Government bars entry to Russian citizens holding Estonian-issued Schengen visas (from 18 Aug); on 16 Aug government rem | Government removes the Soviet T-34 tank monument in Narva. | Prime ministers of Estonia, Latvia, Lithuania and Poland agree to bar Russian citizens with Schengen visas for tourism, ",main
+Russia,Estonia,2022-10-18,1,REC,,0,1,0,0,0,0,Riigikogu adopts statement declaring Russia a terrorist regime and a state sponsor of terrorism.,main
+Russia,Estonia,2023-01-11,1,EXP,,0,0,0,0,0,0,Foreign Ministry orders Russia to cut its Tallinn embassy to 8 diplomats and 15 other staff by 1 Feb (21 staff to leave),main
+Russia,Estonia,2023-03-10,1,EXP,,0,0,0,0,0,0,ISS detains pro-Kremlin activist Aivo Peterson and two others (later convicted of treason for Russia) on 10 Mar; on 24 M,main
+Russia,Estonia,2023-09-13,1,BAN,car_ban_2023,1,0,0,0,0,0,Estonia bans entry of vehicles with Russian licence plates.,main
+Russia,Estonia,2024-01-16,1,LEG,,0,0,0,0,0,0,Arrest (3 Jan) of Tartu University professor Viacheslav Morozov for spying for Russia made public; on 18 Jan police refu,main
+Russia,Estonia,2024-02-20,1,ATT,,0,0,0,0,0,0,ISS announces detention of 10 people for a hybrid operation directed by a Russian special service (attacks on the interi,main
+Russia,Estonia,2024-05-06,1,REC,,0,1,0,0,0,1,Riigikogu adopts statement declaring the Moscow Patriarchate an institution sponsoring Russia's military aggression (75-,main
+Russia,Estonia,2024-09-05,1,ATT,,0,0,0,0,0,0,"Estonia (Foreign Ministry, ISS, prosecutors) attributes the 2020 cyberattacks on Estonian ministries to GRU Unit 29155; ",main
+Russia,Estonia,2025-03-26,1,BAN,,0,1,0,0,0,1,Riigikogu amends the constitution to remove local-election voting rights of Russian and Belarusian citizens; on 9 Apr pa,main
+Russia,Estonia,2025-08-13,1,EXP,,0,0,0,0,0,0,Foreign Ministry declares a First Secretary of the Russian embassy persona non grata for undermining the constitutional ,main
+Russia,Estonia,2025-11-04,1,LEG,,0,0,0,0,0,1,ISS detains pro-Kremlin blogger Oleg Besedin on suspicion of non-violent activity against Estonia in cooperation with Ru,main
+Russia,Estonia,2026-01-13,1,BAN,,0,0,0,0,0,0,"Interior Ministry announces first entry bans on 261 Russian combatants who fought in Ukraine (more than 1,000 further ba",main
+Russia,Estonia,2026-09-29,1,ATT,,0,0,0,0,0,0,Foreign Minister Tsahkna publicly attributes the August 2026 arson at Milrem Robotics in Tallinn to Russian special serv,main
+Russia,Estonia,2026-11-15,1,BAN,,0,0,0,0,0,0,"After an attempted arson at drone maker Threod Systems (14 Nov) attributed to Russian special services, PM Michal announ",main
+Russia,Finland,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Finland expels 1 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Finland,2022-04-15,2,BLK+EXP,invasion_2022,1,0,1,0,0,1,Finland expels 2 Russian embassy staff in reaction to Russia's war in Ukraine. | Fennovoima terminates the contract with Rosatom for the Hanhikivi 1 nuclear plant; the economy ministry had said in Febr,main
+Russia,Finland,2022-09-29,1,BAN,entry_ban_2022,1,0,0,0,0,0,Government announces Finland will deny entry to Russian tourists holding Schengen visas from midnight.,main
+Russia,Finland,2023-06-06,1,EXP,,0,0,0,0,0,0,Finland expels 9 Russian embassy diplomats for intelligence activity.,main
+Russia,Finland,2023-07-19,1,EXP,,0,0,0,0,0,0,President and ministerial committee on foreign and security policy decide to withdraw consent for Russia's consulate gen,main
+Russia,Finland,2023-09-16,1,BAN,car_ban_2023,1,0,0,0,0,0,Finland bans the entry of vehicles with Russian licence plates.,main
+Russia,Finland,2023-11-16,1,BAN,,0,0,0,0,0,0,"Government announces the closure of four south-eastern border crossings with Russia (from 18 Nov), accusing Russia of ch",main
+Russia,Finland,2024-12-26,1,BAN,,0,0,0,0,0,1,"Finnish police and border guard board and seize the Cook Islands-flagged tanker Eagle S, carrying Russian oil, suspected",main
+Russia,Finland,2025-07-15,1,BAN,,0,0,0,0,0,0,Law barring Russian (and Belarusian) nationals from buying property in Finland on national security grounds enters into ,main
+Russia,France,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,France orders four Russian diplomats to leave within a week in solidarity with the UK over the Salisbury attack.,main
+Russia,France,2022-04-04,1,EXP,invasion_2022,1,0,0,0,0,0,France expels 35 Russian diplomats (4 April) and declares six more Russian agents under diplomatic cover persona non gra,main
+Russia,France,2023-03-28,1,REC,,0,1,0,0,0,0,National Assembly adopts a resolution recognising the Holodomor as genocide (168 to 2).,main
+Russia,France,2023-05-17,2,ATT+REC,,0,0,0,0,0,0,"Senate adopts a resolution recognising the Holodomor as genocide. Within 30 days, on 13 June 2023, Foreign Minister Colo | France (VIGINUM and Foreign Ministry) attributes the RRN/Doppelganger disinformation campaign to Russian actors.",main
+Russia,France,2023-11-09,1,ATT,,0,0,0,0,0,1,Foreign Ministry condemns the Russian RRN/Doppelganger network for artificially amplifying and first spreading images of,main
+Russia,France,2024-02-12,1,ATT,,0,0,0,0,0,1,"VIGINUM/SGDSN and the Foreign Minister expose 'Portal Kombat', a coordinated network of at least 193 pro-Russian propaga",main
+Russia,France,2025-04-29,1,ATT,,0,0,0,0,0,0,Foreign Ministry formally attributes a series of cyber attacks on French entities since 2021 (and the 2017 Macron campai,main
+Russia,France,2025-09-30,1,BAN,,0,0,0,0,0,1,French naval forces board and seize the shadow-fleet tanker Boracay off Saint-Nazaire. Further French seizures followed:,main
+Russia,France,2025-11-25,1,LEG,,0,0,0,0,0,0,French authorities arrest three people in Paris suspected of spying and acting for Russia (linked to the association SOS,main
+Russia,France,2026-02-14,1,ATT,navalny_2026,1,0,0,0,0,0,"France, with the UK, Sweden, Germany and the Netherlands, issues a joint statement that Alexei Navalny was poisoned with",main
+Russia,Germany,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Germany expels 4 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Germany,2019-12-04,1,EXP,,0,0,0,0,0,0,Foreign Office expels 2 Russian embassy staff as the federal prosecutor takes over the Tiergarten (Khangoshvili) murder ,main
+Russia,Germany,2020-05-13,1,ATT,,0,0,0,0,0,0,"Chancellor Merkel tells the Bundestag there is ""hard evidence"" of Russian involvement in the 2015 Bundestag hack; an arr",main
+Russia,Germany,2020-06-18,1,LEG,,0,0,0,0,0,0,Federal prosecutor charges Russian national Vadim K. (Krasikov) with the Tiergarten murder and states that Russian centr,main
+Russia,Germany,2021-02-08,1,EXP,navalny_2021,1,0,0,0,0,0,Germany expels one Russian embassy employee in a coordinated response (with Poland and Sweden) to Russia expelling EU di,main
+Russia,Germany,2021-06-21,1,LEG,,0,0,0,0,0,0,Federal prosecutors announce the arrest (18 June) of a Russian scientist working at a German university on suspicion of ,main
+Russia,Germany,2021-08-11,2,ATT+LEG,,0,0,0,0,0,0,"Federal prosecutors announce the arrest in Potsdam of a British national (employee of the British embassy in Berlin) for | Foreign Ministry attributes ""Ghostwriter"" phishing of German lawmakers before the federal election to the Russian state ",main
+Russia,Germany,2021-12-15,1,EXP,,0,0,0,0,0,0,"After the Berlin court verdict on the state-ordered Tiergarten murder, Foreign Minister Baerbock declares 2 Russian dipl",main
+Russia,Germany,2022-02-02,2,BAN+BLK,,0,0,0,0,0,1,German media regulators (ZAK / MABB) ban the broadcasting of RT DE in Germany for lack of a licence. | Chancellor Scholz halts the certification of the Nord Stream 2 pipeline after Russia recognises the Donetsk and Luhansk ,main
+Russia,Germany,2022-04-04,1,EXP,invasion_2022,1,0,0,0,0,0,Germany declares 40 Russian diplomats undesirable after the Bucha killings; the same day the economy ministry places Gaz,main
+Russia,Germany,2022-09-16,1,BAN,,0,0,0,0,0,0,Federal government places Rosneft Deutschland and RN Refining & Marketing (PCK Schwedt refinery stakes) under the truste,main
+Russia,Germany,2022-11-30,2,LEG+REC,,0,0,0,0,0,0,Bundestag adopts the cross-party motion classifying the Holodomor as genocide. | BND (foreign intelligence) employee Carsten L. arrested on suspicion of treason for passing information to Russia (feder,main
+Russia,Germany,2023-04-22,1,EXP,,0,0,0,0,0,0,Germany carries out a mass expulsion of Russian diplomats to reduce the Russian intelligence presence; a Russian governm,main
+Russia,Germany,2023-05-31,1,EXP,,0,0,0,0,0,0,"Foreign Office withdraws consent for four of the five Russian consulates-general in Germany (to close by end of 2023), a",main
+Russia,Germany,2023-08-15,1,LEG,,0,0,1,0,0,0,An employee of the Bundeswehr procurement office (Thomas H.) is arrested after offering his services to Russia at its em,main
+Russia,Germany,2024-04-18,2,ATT+LEG,apt28_2024,1,0,0,0,0,0,Federal prosecutor announces the arrest in Bayreuth of two German-Russian nationals accused of plotting sabotage of mili | Foreign Minister Baerbock and the federal government attribute the 2023 cyberattack on the SPD party executive's e-mail ,main
+Russia,Germany,2025-12-12,1,ATT,,0,0,0,0,0,0,Federal government formally attributes a 2024 cyberattack on German air traffic control to GRU group APT28 and an electi,main
+Russia,Germany,2026-01-22,2,ATT+EXP,navalny_2026,1,0,0,0,0,0,"Germany expels a Russian embassy diplomat the day after the arrest in Berlin (21 Jan) of a German-Ukrainian citizen susp | Germany joins the UK, Sweden, France and the Netherlands in announcing that laboratory analysis shows Alexei Navalny was",main
+Russia,Germany,2026-04-28,1,LEG,,0,0,0,0,0,0,A Kazakh national is arrested in Germany on suspicion of spying for Russia (federal prosecutor).,main
+Russia,Germany,2026-09-01,1,EXP,,0,0,0,0,0,0,Federal government holds Russian state agencies responsible for the attempted drone attack at Leipzig/Halle airport (4 A,main
+Russia,Greece,2018-07-11,1,EXP,,0,0,0,0,0,0,Greece expels 2 Russian diplomats and bars entry to 2 others over attempts to undermine the Prespa (Macedonia name) agre,main
+Russia,Greece,2022-04-06,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry declares 12 members of Russian diplomatic and consular missions personae non gratae.,main
+Russia,Hungary,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Foreign ministry announces expulsion of 1 Russian diplomat (said to conduct intelligence activity) in solidarity with th,main
+Russia,Hungary,2026-09-08,1,EXP,,0,0,0,0,0,0,FM Anita Orban (Magyar government) announces expulsion of 10 members of the Russian diplomatic mission for activities un,main
+Russia,Ireland,2018-03-27,1,EXP,skripal_2018,1,0,0,0,0,0,Government expels one Russian diplomat in solidarity with the UK over the Salisbury attack.,main
+Russia,Ireland,2020-03-04,1,BLK,,0,0,0,0,0,1,Housing Minister Eoghan Murphy signs an order revoking part of the planning permission for the Russian embassy's Orwell ,main
+Russia,Ireland,2022-03-29,1,EXP,invasion_2022,1,0,0,0,0,0,Government asks four senior officials of the Russian embassy to leave the State.,main
+Russia,Ireland,2022-11-24,1,REC,,0,1,0,0,0,0,Seanad Eireann (upper house) passes a motion recognising the Holodomor as genocide of the Ukrainian people.,main
+Russia,Italy,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Italy expels 2 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Italy,2021-03-31,1,EXP,,0,0,0,0,0,0,Italy arrests navy captain Walter Biot for passing classified documents to a Russian officer and expels 2 Russian embass,main
+Russia,Italy,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Di Maio announces the expulsion of 30 Russian diplomats on national security grounds.,main
+Russia,Italy,2023-07-26,1,REC,,0,1,0,0,0,0,Italian Senate votes a resolution recognising the Holodomor as a genocide of the Ukrainian people.,main
+Russia,Italy,2026-07-07,1,EXP,,0,0,0,0,0,0,Police announce the arrest of two people accused of passing classified information to an alleged Russian agent (7 July);,main
+Russia,Latvia,2016-03-29,2,BAN,,0,0,0,0,1,0,.lv registry NIC suspends Sputnik's sputniknews.lv domain after a Foreign Ministry letter citing EU sanctions; on 7 Apr  | Regulator NEPLP suspends retransmission of the Russian channel Rossiya RTR in Latvia for six months for inciting hatred ,main
+Russia,Latvia,2018-02-08,1,BAN,,0,1,0,0,0,1,Saeima adopts Magnitsky-type decision imposing entry bans on 49 Russian citizens.,main
+Russia,Latvia,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Foreign Minister Rinkevics announces expulsion of a Russian embassy second secretary over the Skripal poisoning; one Rus,main
+Russia,Latvia,2018-05-29,1,LEG,,0,0,0,0,0,1,Former Latvian Railways employee Aleksandrs Krasnopjorovs sentenced to 18 months for espionage (filming NATO equipment t,main
+Russia,Latvia,2019-01-31,1,BAN,,0,0,0,0,1,0,Regulator NEPLP suspends Rossiya RTR retransmission for three months for hate speech against Ukrainians.,main
+Russia,Latvia,2020-06-30,1,BAN,,0,0,0,0,1,0,"Regulator NEPLP bans seven RT channels, citing EU sanctions on Dmitry Kiselyov.",main
+Russia,Latvia,2021-02-15,1,BAN,,0,0,1,0,1,0,Regulator NEPLP suspends Rossiya RTR retransmission for 12 months for incitement to hatred.,main
+Russia,Latvia,2021-04-23,1,EXP,vrbetice_2021,1,0,0,0,0,0,Foreign Minister Rinkevics declares one Russian embassy diplomat persona non grata in solidarity with the Czech Republic,main
+Russia,Latvia,2021-06-11,1,LEG,,0,0,0,0,0,0,"MP and former interior minister Janis Adamsons arrested on suspicion of spying for Russia, the day after the Saeima lift",main
+Russia,Latvia,2022-02-24,2,BAN+EXP,invasion_2022,1,0,0,0,0,0,"Regulator NEPLP bans Rossiya RTR (5 years), Rossiya 24 (4 years) and TV Centr International (3 years) with immediate eff | Foreign Minister declares three Russian embassy staff personae non gratae; on 4-5 Apr Latvia downgrades relations and cl",main
+Russia,Latvia,2022-04-21,2,REC,genocide_rec_2022,1,1,0,0,0,0,"Saeima unanimously adopts statement recognising Russia's actions in Ukraine as genocide (83-0). | Saeima suspends the article of the 1994 Latvia-Russia agreement protecting Soviet memorials, allowing demolition of the ",main
+Russia,Latvia,2022-08-11,2,BAN+REC,entry_ban_2022,1,0,0,0,0,0,"Saeima declares Russia a state sponsor of terrorism and calls for a halt to tourist visas for Russians; Riga Victory mon | Prime ministers of Estonia, Latvia, Lithuania and Poland agree to bar Russian citizens with Schengen visas for tourism, ",main
+Russia,Latvia,2023-01-23,1,EXP,,0,0,0,0,0,0,"In solidarity with Estonia, Latvia downgrades relations with Russia to charge d'affaires level from 24 Feb 2023 and tell",main
+Russia,Latvia,2023-09-12,1,BAN,car_ban_2023,1,0,0,0,0,0,Latvia bans entry of vehicles with Russian licence plates.,main
+Russia,Latvia,2024-01-11,1,BAN,,0,1,0,0,0,0,Saeima adopts in final reading the law taking the Moscow House (Moscow city government's cultural and business centre in,main
+Russia,Latvia,2024-03-27,1,EXP,,0,0,0,0,0,0,Foreign Minister declares one Russian embassy diplomat persona non grata over the embassy's provocative public communica,main
+Russia,Latvia,2024-05-23,1,LEG,,0,0,0,0,0,0,State Security Service (VDD) announces it has asked prosecutors (10 May) to charge a Russian citizen with spying on Latv,main
+Russia,Latvia,2025-03-18,1,BAN,,0,0,0,0,0,1,Government bans pedestrian and non-motorised crossings at border checkpoints with Russia and Belarus from 19 Mar 2025.,main
+Russia,Latvia,2025-09-17,1,LEG,,0,0,0,0,0,0,State Security Service (VDD) announces arrest of a Latvian citizen suspected of spying for Russia (held since late Augus,main
+Russia,Latvia,2025-11-03,1,LEG,,0,0,0,0,0,0,Authorities announce arrest of a Latvian national suspected of spying for Russia.,main
+Russia,Latvia,2026-03-12,1,LEG,,0,0,0,0,0,0,VDD asks prosecutors to charge two individuals for the August 2025 arson of railway relay cabinets and a locomotive carr,main
+Russia,Latvia,2026-07-06,1,LEG,,0,0,0,0,0,0,VDD asks prosecutors to charge four persons with espionage on behalf of Russia.,main
+Russia,Lithuania,2015-04-15,2,BAN+LEG,,0,0,1,0,0,1,"Radio and Television Commission suspends RTR Planeta rebroadcasts for three months for propagating violence and instigat | Prosecutor General's Office announces the detention of a Russian citizen, an FSB employee (later named as Nikolai Filipc",main
+Russia,Lithuania,2016-11-16,1,BAN,,0,0,0,1,1,0,"Radio and Television Commission (RTCL) suspends retransmission of the Russian channel RTR Planeta, including online, for",main
+Russia,Lithuania,2017-07-07,1,LEG,,0,0,0,0,0,0,"Vilnius Regional Court convicts Russian FSB officer Nikolai Filipchenko (arrested April 2015) of espionage, including at",main
+Russia,Lithuania,2017-11-16,1,BAN,,0,1,0,0,0,1,Seimas unanimously passes a Magnitsky-type amendment allowing entry bans on foreigners involved in human rights abuses (,main
+Russia,Lithuania,2018-02-14,1,BAN,,0,0,0,0,1,0,Radio and Television Commission suspends free reception of RTR Planeta in Lithuania for 12 months (in force 23 Feb 2018),main
+Russia,Lithuania,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Lithuania expels three Russian diplomats over the Skripal poisoning.,main
+Russia,Lithuania,2018-12-19,1,LEG,,0,0,0,0,0,0,"Prosecutor General Pasilis announces arrests of several Lithuanians, including politician Algirdas Paleckis, on charges ",main
+Russia,Lithuania,2019-03-27,1,LEG,,0,0,0,0,0,1,"Vilnius Regional Court convicts 67 former Soviet officers and officials, almost all Russian citizens tried in absentia (",main
+Russia,Lithuania,2020-07-08,1,BAN,,0,0,0,0,1,0,"Lithuanian Radio and Television Commission (LRTK), at the Foreign Ministry's request, suspends retransmission of five RT",main
+Russia,Lithuania,2021-04-23,1,EXP,vrbetice_2021,1,0,0,0,0,0,Foreign Ministry expels two Russian embassy employees in solidarity with the Czech Republic.,main
+Russia,Lithuania,2022-03-18,2,EXP,invasion_2022,1,0,0,0,0,0,"Lithuania declares four Russian embassy employees personae non gratae; on 4 Apr expels the Russian ambassador, downgrade | Lithuania expels the Russian ambassador (relations downgraded) and closes the Russian consulate in Klaipeda.",main
+Russia,Lithuania,2022-05-10,1,REC,,0,1,0,0,0,0,Seimas unanimously declares Russia a terrorist state and its war in Ukraine genocide.,main
+Russia,Lithuania,2022-09-08,2,BAN+EXP,entry_ban_2022,1,0,0,0,0,0,"Prime ministers of Estonia, Latvia, Lithuania and Poland agree to bar Russian citizens with Schengen visas for tourism,  | Foreign Ministry expels Russia's acting charge d'affaires Sergey Ryabokon for actions incompatible with diplomatic statu",main
+Russia,Lithuania,2022-12-01,1,EXP,,0,0,0,0,0,0,Foreign Ministry declares one Russian embassy employee unwelcome; must leave within five days.,main
+Russia,Lithuania,2023-04-20,1,BAN,,0,1,0,0,0,0,Seimas overrides presidential veto and confirms national sanctions law: no visas or new temporary residence permits for ,main
+Russia,Lithuania,2023-09-11,1,BAN,car_ban_2023,1,0,0,0,0,0,Lithuania bans entry of vehicles with Russian licence plates.,main
+Russia,Lithuania,2024-03-13,1,ATT,,0,0,0,0,0,1,State Security Department (VSD) says the 12 Mar 2024 hammer attack on Navalny ally Leonid Volkov in Vilnius was likely o,main
+Russia,Lithuania,2024-12-09,2,BAN+LEG,,0,0,0,0,0,1,"Prosecutors announce the arrest of a Homeland Union (Conservative) party member on charges of spying for the GRU; on 19  | Seimas bans citizens of Russia, Belarus and China from serving in the Lithuanian armed forces and the Riflemen's Union.",main
+Russia,Lithuania,2025-03-17,1,ATT,,0,0,0,0,0,0,Prosecutors announce that the May 2024 arson at the Vilnius IKEA store was a terrorist act directed by Russian military ,main
+Russia,Lithuania,2025-09-16,1,LEG,,0,0,0,0,0,0,Prosecutors charge 15 people with terrorism offences over the 2024 incendiary parcel plot (DHL/DPD parcels sent from Vil,main
+Russia,Lithuania,2026-01-16,1,ATT,,0,0,0,0,0,0,Prosecutors and criminal police announce charges against a multinational group for an attempted 2024 arson attack on a L,main
+Russia,Luxembourg,2022-04-06,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Asselborn announces that one diplomat of the Russian embassy is declared persona non grata.,main
+Russia,Luxembourg,2023-06-13,1,REC,,0,1,0,0,0,0,Chamber of Deputies adopts a resolution recognising the Holodomor as genocide.,main
+Russia,Malta,2016-10-27,1,BAN,,0,0,0,0,0,0,"Malta withdraws permission for a Russian Navy replenishment tanker, accompanying the Admiral Kuznetsov carrier group bou",main
+Russia,Malta,2019-04-15,1,BAN,,0,0,0,0,0,0,"Malta refuses overflight to two Russian military aircraft flying from Syria to Venezuela, the second such refusal that m",main
+Russia,Malta,2022-03-02,1,BAN,,0,0,0,0,0,0,Malta suspends its citizenship- and residence-by-investment schemes for Russian (and Belarusian) nationals.,main
+Russia,Netherlands,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Netherlands expels two Russian intelligence officers working at the embassy over the Salisbury attack.,main
+Russia,Netherlands,2018-05-25,1,ATT,,0,0,0,0,0,0,The Netherlands and Australia formally hold Russia responsible under international law for its part in the downing of fl,main
+Russia,Netherlands,2018-10-04,1,ATT,,0,0,0,0,0,0,Dutch Defence Minister and MIVD disclose that a GRU close-access hacking operation against the OPCW in The Hague was dis,main
+Russia,Netherlands,2019-06-19,1,LEG,,0,0,0,0,0,0,"The Joint Investigation Team and the Dutch Public Prosecution Service announce that four suspects (three Russians, one U",main
+Russia,Netherlands,2020-12-10,1,EXP,,0,0,0,0,0,0,Dutch government (AIVD investigation) expels two Russian diplomats accused of running a spy network targeting the Dutch ,main
+Russia,Netherlands,2022-03-29,1,EXP,invasion_2022,1,0,0,0,0,0,"Netherlands expels 17 Russian intelligence officers accredited as diplomats, coordinated with Belgium.",main
+Russia,Netherlands,2022-06-16,1,LEG,,0,0,0,0,0,1,"AIVD discloses that it stopped a GRU illegal (Sergey Cherkasov, Brazilian cover identity) from taking up an internship a",main
+Russia,Netherlands,2023-02-18,1,EXP,,0,0,0,0,0,0,"Dutch government orders a reduction of Russian diplomats in The Hague, closes the Russian trade office in Amsterdam and ",main
+Russia,Netherlands,2023-07-07,1,REC,,0,1,0,0,0,0,House of Representatives recognises the Holodomor as genocide of the Ukrainian people.,main
+Russia,Netherlands,2025-05-27,1,ATT,,0,0,0,0,0,0,"AIVD and MIVD attribute the September 2024 hack of the Dutch police and other intrusions to a newly identified, very lik",main
+Russia,Netherlands,2025-09-26,1,LEG,,0,0,0,0,0,1,Dutch prosecutors announce the detention of two 17-year-olds suspected of spying for pro-Russian hackers near Europol an,main
+Russia,Netherlands,2026-02-14,1,ATT,navalny_2026,1,0,0,0,0,0,"The Netherlands, with the UK, Sweden, France and Germany, issues a joint statement that Alexei Navalny was poisoned with",main
+Russia,Norway,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Norway expels 1 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Norway,2018-09-23,1,LEG,,0,0,0,1,0,0,"PST arrests Mikhail Bochkarev, a Russian Federation Council staff member, at Oslo airport (21 Sept) on suspicion of ille",main
+Russia,Norway,2020-08-19,1,EXP,,0,0,0,0,0,0,Norway expels a Russian diplomat (embassy trade section) after PST arrested a Norwegian DNV GL employee on 15 Aug for pa,main
+Russia,Norway,2020-10-13,1,ATT,,0,0,0,0,0,0,Foreign Minister Soreide states that the government holds Russia responsible for the August 2020 cyberattack on the Stor,main
+Russia,Norway,2021-03-23,1,BLK,,0,0,0,0,0,0,Government announces it will block Rolls-Royce's sale of Bergen Engines to Russian-controlled TMH on national security g,main
+Russia,Norway,2022-04-06,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Huitfeldt announces the expulsion of 3 Russian diplomats for activities incompatible with their status.,main
+Russia,Norway,2022-10-06,2,BAN+LEG,,0,0,0,0,0,0,"Government restricts Russian fishing vessels to the ports of Kirkenes, Båtsfjord and Tromsø, with customs inspection at  | PST announces the arrest in Tromso of a university researcher posing as a Brazilian (Mikhail Mikushin, GRU illegal), cha",main
+Russia,Norway,2023-04-13,1,EXP,,0,0,0,0,0,0,Norway declares 15 Russian intelligence officers at the embassy in Oslo personae non gratae.,main
+Russia,Norway,2024-05-23,1,BAN,,0,0,0,0,0,0,Government announces that Russian citizens travelling for tourism and other non-essential purposes will be refused entry,main
+Russia,Norway,2024-11-20,1,LEG,,0,0,0,0,0,0,A security guard at the US embassy in Oslo is arrested on suspicion of spying for Russia and Iran (PST).,main
+Russia,Norway,2025-07-07,1,BAN,,0,0,0,0,0,1,"Government lists Russian fishing companies Norebo JSC and Murman Seafood under Norway's national sanctions regulation, b",main
+Russia,Norway,2025-08-13,1,ATT,,0,0,0,0,0,1,PST chief Beate Gangas publicly attributes the April 2025 hacking of a dam in Bremanger to Russian (pro-Russian) hackers,main
+Russia,Poland,2015-04-24,1,BAN,,0,0,0,0,0,0,Foreign Ministry announces it will deny entry to the Russian Night Wolves motorcycle club (diplomatic note to Russian em,main
+Russia,Poland,2016-05-18,1,LEG,,0,0,0,0,0,0,"Internal Security Agency (ABW) detains Mateusz Piskorski, leader of pro-Russian Zmiana party, on suspicion of espionage ",main
+Russia,Poland,2016-07-04,1,BAN,,0,0,0,0,0,1,Poland suspends the local border traffic regime with Russia's Kaliningrad region (never restored).,main
+Russia,Poland,2017-06-22,1,REC,,0,1,0,0,0,0,Sejm passes amendments to the decommunisation law providing for removal of Soviet-era/Red Army monuments (408-7-15); sig,main
+Russia,Poland,2017-10-11,1,BAN,,0,0,0,0,0,0,"Poland expels Russian historian Dmitry Karnaukhov on ABW recommendation for ""hybrid"" activity against Poland (announced ",main
+Russia,Poland,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Poland expels 4 Russian diplomats in solidarity with UK over Skripal poisoning. Same day ABW announced the 23 Mar detent,main
+Russia,Poland,2021-02-08,1,EXP,navalny_2021,1,0,0,0,0,0,"Poland declares an employee of the Russian consulate-general in Poznan persona non grata, in coordination with Germany a",main
+Russia,Poland,2021-04-15,1,EXP,,0,0,0,0,0,0,"Poland declares 3 Russian embassy diplomats personae non gratae, in solidarity with US measures announced the same day.",main
+Russia,Poland,2022-03-04,3,BAN+EXP+LEG,invasion_2022,1,0,0,0,0,0,"ABW announces detention (night 27-28 Feb, Przemysl) of Spanish-Russian journalist Pablo Gonzalez (Pavel Rubtsov) as an a | Interior minister Kaminski announces expulsion of 45 Russian diplomats identified by ABW as intelligence officers; a Pol | Cabinet approves national (unilateral, pre-EU) ban on Russian coal imports plus a law enabling national asset freezes; o",main
+Russia,Poland,2022-04-26,2,BAN+BLK,,0,0,0,0,0,1,Government publishes Poland's national sanctions list against Russian persons and firms. | Government terminates the 1993 intergovernmental agreement with Russia on the Yamal gas pipeline and Russian gas supplie,main
+Russia,Poland,2022-09-08,1,BAN,entry_ban_2022,1,0,0,0,0,0,"PMs of Poland, Estonia, Latvia, Lithuania announce national entry bans for Russian citizens holding Schengen visas (tour",main
+Russia,Poland,2022-10-26,2,BAN+REC,,0,0,0,0,0,0,Senate unanimously (85-0) adopts resolution recognising the authorities of the Russian Federation as a terrorist regime. | Development minister places Gazprom's 48% stake in EuRoPol Gaz (Polish Yamal section) under compulsory state administrat,main
+Russia,Poland,2022-12-14,1,REC,,0,1,0,0,0,0,Sejm adopts resolution recognising Russia as a state sponsor of terrorism (with amendment blaming Russia for the 2010 Sm,main
+Russia,Poland,2023-05-09,1,REC,,0,0,0,0,0,1,Government Commission on Standardisation of Geographical Names decides Kaliningrad is to be called Krolewiec in Polish; ,main
+Russia,Poland,2023-09-16,1,BAN,car_ban_2023,1,0,0,0,0,0,"Interior minister Kaminski announces ban on entry of all Russian-registered passenger cars from midnight 16/17 Sep 2023,",main
+Russia,Poland,2024-04-18,1,LEG,,0,0,0,0,0,0,Prosecutors announce arrest and charging of Polish citizen Pawel K. for offering to help Russian military intelligence p,main
+Russia,Poland,2024-05-20,1,LEG,,0,0,0,0,0,0,"PM Tusk announces nine people arrested and charged with sabotage (arson, beatings) carried out in Poland on behalf of Ru",main
+Russia,Poland,2024-10-22,1,EXP,,0,0,0,0,0,0,"FM Sikorski withdraws consent for the Russian consulate-general in Poznan and declares its staff unwelcome, attributing ",main
+Russia,Poland,2025-05-11,1,EXP,,0,0,0,0,0,0,PM Tusk formally attributes the May 2024 Marywilska 44 shopping-centre fire in Warsaw to arson ordered by Russian servic,main
+Russia,Poland,2025-11-18,1,EXP,,0,0,0,0,0,0,PM Tusk attributes the 15-16 Nov 2025 Warsaw-Lublin railway sabotage to two Ukrainians working for Russian intelligence ,main
+Russia,Poland,2026-01-13,1,ATT,,0,0,0,0,0,1,Digital affairs minister Gawkowski attributes the late-Dec 2025 cyberattack on Poland's energy grid to Russian sabotage;,main
+Russia,Poland,2026-08-13,1,LEG,,0,0,0,0,0,0,PM Tusk announces ABW detention (7 Aug) and charging of a Russian citizen recruited by Russian intelligence to kill a US,main
+Russia,Poland,2026-10-12,2,ATT+LEG,,0,0,0,0,0,0,"Security-services minister Siemoniak formally attributes the Sept 2026 arson at a Starlink ground station in Poland to R | ABW and National Prosecutor's Office announce six people (five Poles, one Russian) detained and charged over illegal exp",main
+Russia,Portugal,2017-03-02,1,REC,,0,1,0,0,0,0,Assembly of the Republic adopts Voto de Condenação n.º 233/XIII recognising the 1932-33 Holodomor as genocide of Ukraini,main
+Russia,Portugal,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Portugal declares 10 Russian embassy staff personae non gratae.,main
+Russia,Romania,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Foreign ministry announces expulsion of 1 Russian diplomat in solidarity with the UK over the Skripal poisoning.,main
+Russia,Romania,2021-04-26,1,EXP,vrbetice_2021,1,0,0,0,0,0,"Foreign ministry declares Russian deputy military attache Alexei Grichayev persona non grata, in solidarity with the Cze",main
+Russia,Romania,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry declares 10 Russian embassy diplomats personae non gratae for activities breaching the Vienna Conventio,main
+Russia,Romania,2022-11-23,1,REC,,0,1,0,0,0,0,Senate and Chamber of Deputies in joint sitting adopt declaration recognising the 1932-33 Holodomor as a crime against t,main
+Russia,Romania,2023-06-08,1,EXP,,0,0,0,0,0,0,Foreign ministry orders Russia to cut its Bucharest embassy staff to parity with Romania's in Moscow (AP: 51 posts; 40 s,main
+Russia,Romania,2024-05-24,1,EXP,,0,0,0,0,0,0,DIICOT prosecutors announce the arrest of a Romanian man suspected of spying for Moscow since 2022 (sending photos of Ro,main
+Russia,Romania,2024-12-04,1,ATT,,0,0,0,1,0,1,President Iohannis declassifies Supreme Defence Council (CSAT) intelligence documents stating Romania was the target of ,main
+Russia,Romania,2025-03-05,1,EXP,,0,0,0,0,0,0,"Foreign ministry declares Russia's military, air and naval attache Victor Makovskiy and his deputy Evgeny Ignatiev perso",main
+Russia,Romania,2026-05-29,1,EXP,,0,0,0,0,0,0,"After a Russian drone hit an apartment block in Galati, President Dan announces (after CSAT meeting) that the Russian co",main
+Russia,Romania,2026-07-27,1,EXP,,0,0,0,0,0,0,"After repeated Russian drone violations of Romanian airspace, MFA declares a Russian embassy employee persona non grata ",main
+Russia,Romania,2026-10-26,1,ATT,,0,0,0,0,0,0,Romanian Intelligence Service (SRI) and anti-organised-crime prosecutors (DIICOT) announce that the 14 Sep 2026 fire at ,main
+Russia,Slovakia,2018-12-05,1,EXP,,0,0,0,0,0,0,PM Pellegrini announces Slovakia expelled (on 22 Nov 2018) a Russian diplomat from the military attache's office for esp,main
+Russia,Slovakia,2020-08-10,1,EXP,,0,0,0,0,0,0,Foreign ministry announces expulsion of 3 Russian embassy staff: Slovak visa misused and a serious crime committed in an,main
+Russia,Slovakia,2021-04-22,1,EXP,vrbetice_2021,1,0,0,0,0,0,PM Heger announces expulsion of 3 Russian diplomats in solidarity with the Czech Republic over Vrbetice.,main
+Russia,Slovakia,2022-03-14,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry expels 3 Russian embassy staff (72 hours) on intelligence-service information as police detain Slovaks ,main
+Russia,Slovakia,2023-02-16,1,REC,,0,1,0,0,0,0,National Council adopts resolution designating Russia a state sponsor of terrorism and its current regime terrorist.,main
+Russia,Slovakia,2023-06-20,1,REC,,0,1,0,0,0,0,National Council adopts resolution recognising the Holodomor as genocide of the Ukrainian people.,main
+Russia,Slovakia,2023-09-15,1,EXP,,0,0,1,1,0,0,Foreign ministry expels one Russian embassy diplomat for a suspected breach of the Vienna Convention (caretaker Odor gov,main
+Russia,Slovenia,2022-04-15,1,EXP,invasion_2022,1,0,1,0,0,0,Slovenia orders the Russian embassy in Ljubljana to cut staff by 33 (in protest at Bucha killings).,main
+Russia,Slovenia,2023-01-30,1,LEG,,0,0,0,0,0,0,"Arrest (Dec 2022, by intelligence agency SOVA and police) of two Russian SVR illegals posing as Argentine citizens in Lj",main
+Russia,Slovenia,2023-05-23,1,REC,,0,1,0,0,0,0,National Assembly adopts declaration recognising the Holodomor as genocide (67-8).,main
+Russia,Slovenia,2024-03-21,1,EXP,,0,0,0,0,0,0,Foreign ministry declares a Russian embassy diplomat persona non grata for activities incompatible with diplomatic statu,main
+Russia,Slovenia,2024-07-31,1,LEG,,0,0,0,0,0,0,Ljubljana District Court convicts the Russian illegals couple arrested in Dec 2022 ('Maria Mayer' and 'Ludwig Gisch') of,main
+Russia,Spain,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Spain expels 2 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Spain,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Albares announces the expulsion of about 25 Russian diplomats and embassy staff (27 in the final count),main
+Russia,Sweden,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Sweden expels 1 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
+Russia,Sweden,2019-02-26,1,LEG,,0,0,0,1,0,0,Säpo arrests a Swedish tech consultant (ex-Scania/Volvo Cars) in central Stockholm while meeting a Russian diplomat (SVR,main
+Russia,Sweden,2021-02-08,2,EXP+LEG,navalny_2021,1,0,0,0,0,0,Sweden expels one Russian embassy employee in a coordinated response (with Germany and Poland) to Russia expelling a Swe | Prosecutors charge the consultant arrested in Feb 2019 with espionage for selling Scania and Volvo Cars information to a,main
+Russia,Sweden,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Linde announces the expulsion of 3 Russian diplomats for spying.,main
+Russia,Sweden,2022-11-11,1,LEG,,0,0,0,0,0,0,Prosecutors charge brothers Peyman and Payam Kia (arrested Sept and Nov 2021; one a former Säpo/military intelligence of,main
+Russia,Sweden,2023-01-19,1,LEG,,0,0,0,0,0,0,Stockholm District Court convicts the Kia brothers of aggravated espionage for Russia's GRU (Peyman Kia life imprisonmen,main
+Russia,Sweden,2023-04-25,1,EXP,,0,0,0,0,0,0,Sweden expels 5 Russian embassy employees for activities incompatible with diplomatic status.,main
+Russia,Sweden,2023-08-28,1,LEG,,0,0,0,0,0,0,"Prosecutor charges a 60-year-old Swedish-Russian man (the Nacka suspect, reported as Sergey Skvortsov) with aggravated u",main
+Russia,Sweden,2026-02-14,2,ATT+BAN,navalny_2026,1,0,0,0,0,1,"Sweden joins the UK, France, Germany and the Netherlands in announcing that laboratory analysis shows Alexei Navalny was | Swedish coast guard and police stop and detain the cargo ship Caffa for suspected false-flag sailing (6 Mar), then board",main
+Russia,Sweden,2026-04-15,1,ATT,,0,0,0,0,0,0,Civil Defence Minister Bohlin publicly attributes a foiled 2025 destructive cyberattack on a heating plant in western Sw,main
+Russia,United Kingdom,2016-01-21,1,ATT,,0,0,0,0,0,0,Litvinenko Inquiry report published; Home Secretary tells Parliament the Russian state was probably involved in the murd,main
+Russia,United Kingdom,2018-02-15,2,ATT+EXP,skripal_2018,1,0,0,0,0,0,Foreign Office publicly attributes the June 2017 NotPetya cyber attack to the Russian military. | PM May attributes the Salisbury Novichok poisoning to the Russian state and expels 23 Russian diplomats identified as un,main
+Russia,United Kingdom,2018-04-16,1,ATT,,0,0,0,0,0,0,NCSC with FBI and DHS issue joint technical alert attributing global targeting of routers and network infrastructure to ,main
+Russia,United Kingdom,2018-09-05,1,LEG,,0,0,0,0,0,0,CPS charges two Russians ('Petrov' and 'Boshirov') in absentia over the Salisbury attack; PM says they are GRU officers.,main
+Russia,United Kingdom,2020-02-20,1,ATT,,0,0,0,0,0,0,Foreign Office attributes the October 2019 cyber attacks on Georgia to the GRU.,main
+Russia,United Kingdom,2020-07-16,1,ATT,,0,0,0,0,0,0,"Foreign Secretary attributes cyber attacks on COVID-19 vaccine developers to APT29, part of the Russian intelligence ser",main
+Russia,United Kingdom,2020-10-19,1,ATT,,0,0,0,0,0,0,Government attributes cyber reconnaissance against the Tokyo 2020 Olympics and the 2018 Winter Games attack to the GRU.,main
+Russia,United Kingdom,2021-04-15,1,ATT,,0,0,0,0,0,0,"Government attributes the SolarWinds compromise to Russia's SVR, jointly with the US; Russian ambassador summoned.",main
+Russia,United Kingdom,2021-08-20,1,ATT,,0,0,0,0,0,1,UK (with US) sanctions seven FSB operatives it holds directly responsible for the poisoning of Alexei Navalny.,main
+Russia,United Kingdom,2021-09-21,1,LEG,,0,0,0,0,0,0,"CPS authorises charges against a third GRU officer ('Sergey Fedotov', real name Denis Sergeev) over the Salisbury attack",main
+Russia,United Kingdom,2022-02-24,1,BAN,,0,0,0,0,0,0,PM announces ban on Aeroflot from the UK; followed by ban on Russian ships from UK ports (1 March 2022) and Ofcom revoki,main
+Russia,United Kingdom,2022-05-10,1,ATT,,0,0,0,0,0,0,"Government attributes the 24 February 2022 Viasat cyber attack to Russia, alongside EU and US statements.",main
+Russia,United Kingdom,2023-09-06,1,BAN,,0,0,0,0,0,0,Home Secretary lays order to proscribe the Russian Wagner Group as a terrorist organisation (proscription confirmed by g,main
+Russia,United Kingdom,2023-12-07,1,ATT,,0,0,0,0,0,0,Government attributes sustained political cyber-interference (Star Blizzard) to FSB Centre 18; two individuals sanctione,main
+Russia,United Kingdom,2024-04-26,1,EXP,,0,0,0,0,0,0,Charges made public against Dylan Earl and others over a Wagner-linked arson attack in London and the Russian ambassador,main
+Russia,United Kingdom,2025-02-06,1,EXP,,0,0,0,0,0,0,Foreign Office revokes the accreditation of one Russian diplomat in reciprocal response to Russia expelling a British di,main
+Russia,United Kingdom,2025-03-12,1,EXP,,0,0,0,0,0,0,Foreign Office revokes the accreditation of one Russian diplomat and one diplomatic spouse after Russia expelled two Bri,main
+Russia,United Kingdom,2025-07-18,1,ATT,,0,0,0,0,0,0,"Government sanctions three GRU units and 18 officers and attributes a sustained cyber campaign to them, including X-Agen",main
+Russia,United Kingdom,2025-09-18,1,LEG,,0,0,0,0,0,0,Counter-terrorism police announce arrest of three people in Essex on suspicion of assisting Russian intelligence (Nation,main
+Russia,United Kingdom,2025-10-23,1,LEG,,0,0,0,0,0,0,Metropolitan Police announce arrest of three men in London on suspicion of assisting Russia's foreign intelligence servi,main
+Russia,United Kingdom,2025-12-04,1,ATT,,0,0,0,0,0,0,"Following the Dawn Sturgess Inquiry report, the government holds the GRU and President Putin responsible for the Salisbu",main
+Russia,United Kingdom,2026-02-02,2,ATT+EXP,navalny_2026,1,0,0,0,0,0,"Foreign Office revokes the accreditation of one Russian diplomat in reciprocal response to Russia expelling a British di | UK, with Sweden, France, Germany and the Netherlands, announces that laboratory analysis shows Russia poisoned Alexei Na",main
+Russia,United Kingdom,2026-07-13,1,ATT,,0,0,0,0,0,1,"UK, alongside the EU, attributes a failed cyber attack on Poland's energy grid to FSB Centre 16 and sanctions GRU cyber ",main
+Russia,United Kingdom,2026-09-09,1,LEG,,0,0,0,0,0,0,CPS and counter-terrorism police announce charges against Joshua Cammidge for assisting the GRU Volunteer Corps and prep,main
+China,France,2019-04-25,1,MIL,,0,0,0,0,0,0,French frigate Vendémiaire's Taiwan Strait transit becomes public; China accuses France of illegal entry.,mil_check
+China,Germany,2021-08-02,1,MIL,,0,0,0,0,0,0,"Frigate Bayern deploys to the Indo-Pacific including the South China Sea, the first German warship there in about two de",mil_check
+China,Germany,2024-09-13,1,MIL,,0,0,0,1,0,0,"Frigate Baden-Württemberg and supply ship Frankfurt am Main transit the Taiwan Strait, the first German transit in 22 ye",mil_check
+China,Netherlands,2024-05-31,1,MIL,,0,0,0,0,0,0,Frigate HNLMS Tromp transits the Taiwan Strait.,mil_check
+China,United Kingdom,2018-09-06,1,MIL,,0,0,0,0,0,0,HMS Albion's 31 Aug 2018 passage near the Paracel Islands becomes public; Royal Navy says it exercised freedom-of-naviga,mil_check
+China,United Kingdom,2021-09-27,1,MIL,,0,0,0,1,0,0,"HMS Richmond transits the Taiwan Strait, the first Royal Navy warship transit in years (reported as first since 2008 for",mil_check
+Russia,Belgium,2022-02-26,1,MIL,arms_2022,1,0,0,1,0,0,"Belgian government announces weapons for Ukraine (machine guns, then automatic rifles and 200 anti-tank weapons).",mil_check
+Russia,Bulgaria,2022-11-03,1,MIL,,0,1,0,0,0,0,"National Assembly votes (175-49) to provide military aid to Ukraine for the first time, instructing the government to dr",mil_check
+Russia,Czech Republic,2022-01-26,1,MIL,arms_2022,1,0,0,0,0,0,"Government approves donation of about 4,000 152 mm artillery shells to Ukraine (first Czech lethal aid; pre-invasion); o",mil_check
+Russia,Czech Republic,2022-04-05,1,MIL,,0,0,0,0,0,0,Czech Republic ships T-72 tanks and BVP-1 infantry fighting vehicles to Ukraine (first tanks supplied to Ukraine by any ,mil_check
+Russia,Denmark,2022-02-27,1,MIL,arms_2022,1,0,0,0,0,0,"PM Frederiksen announces Denmark will send 2,700 anti-tank weapons to Ukraine.",mil_check
+Russia,Estonia,2022-01-21,1,MIL,baltic_arms_jan2022,1,0,0,0,0,0,Joint Baltic defence ministers' statement: Estonia will send Javelin anti-tank missiles to Ukraine (first lethal aid; wi,mil_check
+Russia,Finland,2022-02-28,1,MIL,arms_2022,1,0,0,0,0,0,"Finland takes the ""historic"" decision to supply weapons to Ukraine (1,500 rocket launchers, 2,500 assault rifles, ammuni",mil_check
+Russia,France,2022-02-26,1,MIL,arms_2022,1,0,0,1,0,0,France decides to deliver defensive military equipment and fuel to Ukraine (first acknowledged lethal aid).,mil_check
+Russia,France,2023-01-04,1,MIL,,0,0,0,0,0,0,"President Macron announces delivery of AMX-10 RC light tanks to Ukraine, presented by the Elysee as the first Western-de",mil_check
+Russia,France,2023-07-11,1,MIL,,0,0,0,0,0,0,President Macron announces at the Vilnius NATO summit that France will supply SCALP long-range cruise missiles to Ukrain,mil_check
+Russia,France,2024-05-28,1,MIL,,0,0,0,0,0,0,"At a press conference with Chancellor Scholz, President Macron says Ukraine may use French SCALP missiles against milita",mil_check
+Russia,Germany,2022-02-26,1,MIL,arms_2022,1,0,0,0,0,0,"Germany reverses its policy of not sending weapons to conflict zones: 1,000 anti-tank weapons and 500 Stinger missiles f",mil_check
+Russia,Germany,2023-01-25,1,MIL,,0,0,0,0,0,0,Federal government confirms it will send 14 Leopard 2A6 main battle tanks to Ukraine and authorise re-export by partners,mil_check
+Russia,Germany,2024-05-31,1,MIL,,0,0,0,1,0,0,Federal government (spokesman Hebestreit) announces that Ukraine may use German-supplied weapons against military target,mil_check
+Russia,Greece,2022-02-27,1,MIL,arms_2022,1,0,0,0,0,0,"Greek government decides to send defensive military material to Ukraine, flown by two C-130 aircraft (seized Kalashnikov",mil_check
+Russia,Italy,2022-02-28,1,MIL,arms_2022,1,0,0,0,0,0,"Council of Ministers adopts decree-law n. 16/2022 authorising the transfer of military means, materials and equipment to",mil_check
+Russia,Latvia,2022-01-21,1,MIL,baltic_arms_jan2022,1,0,0,0,0,0,Joint Baltic defence ministers' statement: Latvia will send Stinger anti-aircraft missiles to Ukraine (first lethal aid),mil_check
+Russia,Lithuania,2022-01-21,1,MIL,baltic_arms_jan2022,1,0,0,0,0,0,Defence Ministry announces Lithuania will hand over Stinger anti-aircraft missiles to Ukraine (first lethal aid; joint B,mil_check
+Russia,Netherlands,2022-02-26,1,MIL,arms_2022,1,0,0,0,0,0,Dutch government agrees to ship 200 Stinger air-defence missiles to Ukraine.,mil_check
+Russia,Netherlands,2024-05-31,1,MIL,,0,0,0,0,0,1,Foreign Minister Bruins Slot says the Netherlands does not object to Ukraine using Dutch-supplied F-16s against targets ,mil_check
+Russia,Norway,2022-02-28,1,MIL,arms_2022,1,0,0,0,0,0,"Norway decides to send up to 2,000 M72 anti-tank weapons to Ukraine, departing from its practice of not exporting arms t",mil_check
+Russia,Poland,2022-02-01,1,MIL,arms_2022,1,0,0,0,0,0,Government approves first transfer of lethal aid to Ukraine: Piorun MANPADS and ammunition; PM Morawiecki announces in K,mil_check
+Russia,Poland,2023-01-11,1,MIL,,0,0,0,0,0,0,President Duda announces in Lviv that Poland will hand Ukraine a company of Leopard 2 tanks (first Western-made main bat,mil_check
+Russia,Poland,2023-03-16,1,MIL,,0,0,0,0,0,0,"President Duda announces Poland will give Ukraine about a dozen MiG-29 fighter jets, first four within days (first NATO ",mil_check
+Russia,Slovakia,2022-04-08,1,MIL,,0,0,0,0,0,0,PM Heger announces Slovakia has donated its S-300 air-defence system to Ukraine (first long-range air-defence system giv,mil_check
+Russia,Slovakia,2023-03-17,1,MIL,,0,0,0,0,0,0,Government approves transfer of 13 MiG-29 fighter jets (and part of Kub air-defence system) to Ukraine; second NATO stat,mil_check
+Russia,Spain,2022-03-02,1,MIL,arms_2022,1,0,0,0,0,0,"Government decides to send offensive weapons directly to Ukraine (1,370 anti-tank grenade launchers, 700,000 cartridges,",mil_check
+Russia,Sweden,2022-02-27,1,MIL,arms_2022,1,0,0,0,0,0,"PM Andersson announces Sweden will send 5,000 anti-tank weapons to Ukraine, breaking its doctrine of not arming countrie",mil_check
+Russia,United Kingdom,2022-01-17,1,MIL,,0,0,0,0,0,0,Defence Secretary announces first UK lethal aid to Ukraine: light anti-armour weapons (NLAW).,mil_check
+Russia,United Kingdom,2023-01-14,1,MIL,,0,0,0,0,0,0,PM confirms UK will send Challenger 2 main battle tanks to Ukraine (first Western main battle tanks).,mil_check
+Russia,United Kingdom,2023-05-11,1,MIL,,0,0,0,0,0,0,Defence Secretary confirms donation of Storm Shadow long-range cruise missiles to Ukraine (first Western long-range miss,mil_check
