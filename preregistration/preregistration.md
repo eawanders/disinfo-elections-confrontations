@@ -172,11 +172,13 @@ gets two sets of bins, one for events dated before 1 July 2025 and one for event
   refit the model 1,000 times (seed 2026). The one-sided p-value is (1 + number of draws
   with a contrast at least as large as observed) / (1 + number of draws). Clustered
   one-sided p-values are reported as secondary.
-- Why: on synthetic datasets with no true effect (`--synthetic`), the clustered test
-  for H2a rejected at 0.05 in 20% of 40 runs and in 10% of a second 40, because few
-  units are treated in the new period. Randomisation inference rejected in 5% (H2a)
-  and 2.5% (H2b) of the second 40. Forty runs give a rough check only. H1 rejected in 2.5% to 10% of runs, close to the nominal 5%, so H1 keeps
-  clustered standard errors. The calibration scripts are in the repository.
+- Why randomisation inference: few units are treated in the new period, and the panel
+  has 29 clusters. On synthetic datasets with no true effect (`--synthetic`;
+  `code/checks/`), the clustered test for H2a rejected at 0.05 in 20%, 10% and 7.5% of
+  three batches of 40. In the last batch (100 draws each), randomisation inference
+  rejected in 5% (H2a), 2.5% (H2b) and 7.5% (H1a and H1b each); at least one of H1a and
+  H1b passed the Holm threshold in 10%. Forty datasets give a rough check only (4 of 40
+  is within sampling error of 5%), and the synthetic cases are simpler than real ones.
 
 **5.4 Effect size.** Percentage change (Poisson) and percentage points (WLS), with 95%
 confidence intervals.
