@@ -63,7 +63,7 @@ Everything else in this document is secondary or exploratory and is labelled so.
   to November 2026).
 - The confrontations and elections for July 2025 to November 2026 were coded by AI
   agents with web search, under the written rules, and committed (`58057e1`) before the
-  cases were pulled. The agents were told not to open EUvsDisinfo.
+  cases were pulled, and without viewing EUvsDisinfo.
 - `code/14_prereg_tests.py` and `code/15_s1_gdelt.py` have run only on synthetic cases
   or placebo event dates.
 
