@@ -23,7 +23,8 @@ its government confronts Russia.
   GDELT 1.0 (second outcome; usable 2015 to 2021 only).
 
 **Treatments**
-- National elections: 103 in the sample (`data/coded/elections_2014_2025.csv`).
+- National elections: 103 in the sample to June 2025 (`data/coded/elections_*.csv`; the
+  2026 and scheduled 2027 elections are coded too, because they enter the lead bins).
 - Confrontations: dated public acts by a sample government against Russia, coded by rule
   (`data/coded/confrontation_acts.csv`; rules in `data/raw/confrontations_coding/RULES.md`).
   This list is new. A random audit of 55 events confirmed 87% exactly.
@@ -37,7 +38,7 @@ months before to 6 months after each event (reference: months -12 to -7).
 
 | Step | Script | In | Out |
 |---|---|---|---|
-| 1 | `01_data_checks.py` | EUvsDisinfo copy | `derived/country_month_cases.csv` |
+| 1 | `01_data_checks.py` | EUvsDisinfo copy (Hugging Face) | `derived/country_month_cases.csv` (now a check only) |
 | 2 | `02_validate_copy.py` | EUvsDisinfo copy + second scrape | agreement report |
 | 3-5 | `03_`, `04_`, `05_` | cases, elections | first, election-only design (kept for reference); figures 1-5 |
 | 6 | `06_gdelt_build.py` | GDELT 1.0 daily files | `raw/gdelt_events/` (not in repo) |
@@ -47,14 +48,27 @@ months before to 6 months after each event (reference: months -12 to -7).
 | 10 | `10_robustness_russia.py` | monthly panel | `derived/robustness_russia.csv` |
 | 11 | `11_replicate_stewart.py` | monthly panel | `derived/replication_stewart.csv` |
 | 12 | `12_acled_unrest.py` | monthly panel + ACLED | `derived/robustness_acled.csv` |
+| 13 | `13_pull_euvsdisinfo_mcp.py` | EUvsDisinfo API (key needed) | `raw/euvsdisinfo_mcp/<run>/` (not in repo) |
+| 16 | `16_cases_from_api.py` | full API pull | `derived/country_month_cases_api.csv` (to June 2025; feeds step 8) |
+| 14 | `14_prereg_tests.py` | full API pull + treatments | pre-registered tests H1 and H2 (**not yet run on real data**) |
+| 15 | `15_s1_gdelt.py` | `raw/gdelt_events/` + treatments | pre-registered secondary test S1 (**not yet run on real data**) |
+
+`code/checks/` holds the calibration of the randomisation tests and an audit of step 14
+against step 1.
 
 ## Status
 
 - Analyses of 2015 to June 2025 (steps 1 to 12): done. They were **not** pre-registered.
   The main specification was fixed on 8 December 2026 before its results were seen; the
   robustness checks followed; exploratory analyses are labelled in the code.
-- Pre-registration of two further tests (a hostility test and an out-of-sample test on
-  July 2025 to December 2026): in `preregistration/`, **not yet submitted**.
+- From 15 December 2026 the cases come from the official EUvsDisinfo API (step 13). It
+  holds every case in the Hugging Face copy plus 158 more. Steps 9 to 12 were rerun on it
+  and on the updated coding. Main result: cases in the three months before an election
+  -12.7% [-31.0, +10.6]; in the month of a confrontation +7.2% [-7.1, +23.8].
+- Pre-registration (`preregistration/`): a confirmatory hostility test (H1), a
+  descriptive out-of-sample check on July 2025 to November 2026 (H2) and a secondary
+  GDELT test (S1). **Not yet submitted.** The treatments for the new period are frozen
+  and the cases are pulled but unread.
 
 ## Data and licences
 
@@ -63,7 +77,9 @@ See `data/README.md` for every source, version, hash and known limit.
 - **In this repository:** our coded data (elections, confrontations, coding files and
   audit) and the derived country-month and country-week panels.
 - **Not in this repository:** third-party raw files. To rebuild them:
-  - EUvsDisinfo: Hugging Face `NLP-UniBW/eu_vs_disinfo`, revision
+  - EUvsDisinfo: the official API (`code/13_pull_euvsdisinfo_mcp.py`; ask the EUvsDisinfo
+    team for a key), saved to `data/raw/euvsdisinfo_mcp/`. Earlier copy, kept as a
+    check: Hugging Face `NLP-UniBW/eu_vs_disinfo`, revision
     `979d1a1f6e571ee2384921777a0026179748275c`, saved to `data/raw/euvsdisinfo_hf/`.
     EUvsDisinfo (EEAS East StratCom Task Force) content: reuse authorised with
     acknowledgement of the source (EEAS legal notice). Counts here are derived from it.
@@ -82,6 +98,7 @@ Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Run from the reposito
 ```sh
 RUN="uv run -q --no-project --with pandas --with pyarrow --with pyfixest --with scipy --with matplotlib --with statsmodels --with openpyxl python -I"
 $RUN code/07_confrontations_build.py data/raw/confrontations_coding data/coded data/derived
+$RUN code/16_cases_from_api.py data data/raw/euvsdisinfo_mcp/<run>   # needs the API pull
 $RUN code/08_build_panels.py data          # needs data/raw/gdelt_events
 $RUN code/09_event_study_euvs.py data figures
 $RUN code/10_robustness_russia.py data

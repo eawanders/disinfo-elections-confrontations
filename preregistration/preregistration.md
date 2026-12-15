@@ -25,7 +25,9 @@ confronting state?
   to Russia.
   - H1a (primary tag set A): "Russophobia" or "Anti-Russian".
   - H1b (broader tag set B, defined in 3.2).
-- **H2 (out of sample, 1 July 2025 to 30 November 2026).** For events in the new period:
+- **H2 (out of sample, 1 July 2025 to 30 November 2026; a registered descriptive check,
+  not a confirmatory test, because the period holds few cases: see 4.2 and 5.6).** For
+  events in the new period:
   - H2a: EUvsDisinfo cases about a country do **not** rise in the three months before
     its national elections.
   - H2b: EUvsDisinfo cases about a country rise in the month its government confronts
@@ -38,20 +40,23 @@ confronting state?
    <https://euvsdisinfo.eu/disinformation-cases/>. One record per case: title, summary,
    publication date, outlets, languages, "countries / regions discussed", and narrative
    tags assigned by the Task Force.
-   - 6 January 2015 to 15 July 2025: Hugging Face copy `NLP-UniBW/eu_vs_disinfo`,
-     revision `979d1a1f…`, SHA-256 `f2ff6353…` (validated against a second scrape: 99.4%
-     of cases match).
-   - 1 July 2025 to 30 November 2026: pulled from the official EUvsDisinfo MCP server
-     (`mcp.euvsd.info`, tool `cases`; access granted by the EUvsDisinfo team) with
-     `code/13_pull_euvsdisinfo_mcp.py`, after the treatments are committed (2.3). The
-     pull also covers January to June 2025, to check that its fields match the
-     Hugging Face copy. We record the pull date and the file hash (`MANIFEST.txt`).
+   - Source for the whole period: the official EUvsDisinfo MCP server (`mcp.euvsd.info`,
+     tool `cases`; access granted by the EUvsDisinfo team), pulled on 15 December 2026
+     with `code/13_pull_euvsdisinfo_mcp.py`, after the treatments were committed (2.3).
+     19,907 cases, 6 January 2015 to 8 December 2026, SHA-256 `c5ab6fb3…6229` (full hash
+     in `MANIFEST.txt`).
+   - Check: the Hugging Face copy `NLP-UniBW/eu_vs_disinfo` (revision `979d1a1f…`), used
+     for our earlier analyses. For January 2015 to June 2025 the API holds 19,280 cases
+     and the copy 19,143; 19,120 match, with the same month (99.99%), tags (99.99%) and
+     countries. The API has 158 cases the copy lacks (103 dated 2024 or 2025).
 2. **Confrontations** (our coding): dated public acts by a sample government aimed at
    Russia. Rules: `data/raw/confrontations_coding/RULES.md`. 238 events from 2015 to June
    2025 and 76 from July 2025 to November 2026; a random audit of 55 of the earlier
    events confirmed 87% exactly.
 3. **Elections** (our coding): national lower-house elections and powerful-president
-   elections, round 1 dates.
+   elections, round 1 dates. Elections scheduled for December 2026 to November 2027
+   (`data/coded/elections_2027.csv`, as known on 15 December 2026) enter the lead bins
+   as controls; four of their dates are not yet official and are marked.
 4. **GDELT 1.0** daily event files, for the secondary test S1 (section 5.8).
 
 **2.2 Availability.** EUvsDisinfo: public website; reuse authorised with acknowledgement
@@ -112,12 +117,12 @@ Nyström (2025, Uppsala thesis) regress EUvsDisinfo case counts on elections.
   locating the database's filter controls on 15 December 2026, we saw the titles and
   dates of about five cases from early December 2026 (outside the analysis window). We
   saw no countries, tags or counts.
-- The pull was made on 15 December 2026, after the treatments were frozen (2.3): 1,600
-  cases dated 25 December 2024 to 8 December 2026, SHA-256 `64d65b62…a68` (full hash in
-  `MANIFEST.txt`). The script printed only counts, dates and the hash.
-- Checks on the overlap months only (January to June 2025, already seen): the pull has
-  at least as many cases as the Hugging Face copy in every month, and for the 891 cases
-  in both, the tags, countries and months agree exactly.
+- The pulls were made on 15 December 2026, after the treatments were frozen (2.3). The
+  script printed only counts, dates and the hash. We compared the pull with the Hugging
+  Face copy for January 2015 to June 2025 only (2.1).
+- We reran the count analyses for 2015 to June 2025 on the API data and the updated
+  coding: months -3 to -1 before an election -12.7% [-31.0, +10.6]; confrontation month
+  +7.2% [-7.1, +23.8].
 - One fact about the new period is known: it holds 614 cases in total (about 36 a month,
   against about 155 a month in early 2025). We do not know why. It could be a real fall
   in the database's output or an incomplete index. We saw no counts by country, month or
@@ -139,17 +144,26 @@ by country; effects relative to the reference bin.
 number of cases. Cells with no cases are dropped. Sample: January 2015 to November 2026
 (the period after June 2025 is used once collected).
 - Confirmatory parameter: confrontation bin 0 minus the reference bin.
-- H1a and H1b are supported if this parameter is positive with p < 0.05 (two-sided),
-  with a Holm correction across H1a and H1b.
+- Inference is by randomisation inference. Each confrontation moves to a random month of
+  the same calendar year in the same country; elections stay fixed. We refit 1,000 times
+  (seed 2026). The two-sided p-value is (1 + number of draws with an absolute contrast at
+  least as large as observed) / (1 + number of draws).
+- H1a and H1b are supported if the parameter is positive with p < 0.05, with a Holm
+  correction across H1a and H1b. Clustered p-values are reported as secondary.
 
-**5.3 H2.** Poisson on case counts, panel January 2015 to November 2026. Each event type
+**5.3 H2 (descriptive check).** Poisson on case counts, panel January 2015 to November 2026. Each event type
 gets two sets of bins, one for events dated before 1 July 2025 and one for events from
 1 July 2025. Confirmatory parameters use the new-event bins only.
 - H2a: election bin -3 to -1 minus the reference bin. One-sided test for a rise,
-  alpha = 0.05. H2a is supported if this test is **not** significant. We report the
-  estimate and its upper 95% bound.
-- H2b: confrontation bin 0 minus the reference bin. One-sided test for a rise; H2b is
-  supported if p < 0.05.
+  alpha = 0.05. We call the data consistent with H2a only if the test is **not**
+  significant **and** the upper bound of the 90% clustered interval is below +22%. That
+  bound is the election-year effect in our reconstruction of Stewart et al.'s design on
+  our sample (b = 0.198; their published coefficient is 0.402, about +49%). If the upper
+  bound is above +22%, the result is uninformative, not support.
+- H2b: confrontation bin 0 minus the reference bin. One-sided test for a rise; the data
+  are consistent with H2b if p < 0.05.
+- Elections after November 2026 get their own bins (controls). Confrontations after
+  November 2026 cannot be known, so the last months may sit in unobserved lead windows.
 - Events late in the window have incomplete post-event bins; bins with no data are not
   estimated.
 - **Inference for H2 is by randomisation inference**, not by clustered standard errors.
@@ -175,14 +189,16 @@ qualifying elections (in 13 countries), 76 confrontation events (in 21 countries
 614 cases in the whole database for the period. A null H2b is weak
 evidence against a confrontation effect.
 
-**5.7 Robustness (secondary).** For H1 and H2: the strict confrontation list, and
+**5.7 Robustness (secondary; clustered p-values).** For H1 and H2: the strict confrontation list, and
 dropping wave events. For H1: tag set A as a count outcome (Poisson) controlling for
 log(1 + all cases).
 
-**5.8 Secondary test S1 (GDELT).** Russian state outlets (RT, Sputnik, TASS), January
+**5.8 Secondary test S1 (GDELT; `code/15_s1_gdelt.py`, run so far only with placebo event
+dates).** Russian state outlets (RT, Sputnik, TASS), January
 2015 to December 2021: among the outlets' coded events involving the country **and not
 involving Russia as an actor**, the share of conflict events (QuadClass 3 or 4) and the
-mean Goldstein score. Same design as H1 (WLS, weighted by events). The existing panel
+mean Goldstein score. Same design as H1 (WLS, weighted by events; clustered and
+randomisation p-values). The existing panel
 columns `conflict_share` and `tone_mean` are not used: the first includes the reported
 confrontation itself, and the second averages tone over all documents.
 

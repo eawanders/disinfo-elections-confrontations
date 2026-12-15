@@ -8,10 +8,11 @@ Also: all articles by the power's outlets that month (the denominator), and the
 conflict share (QuadClass 3 or 4) and mean tone of the country's events.
 
 Outcome B (Russia only): EUvsDisinfo cases discussing the country
-(derived/country_month_cases.csv, January 2015 to June 2025).
+(derived/country_month_cases_api.csv from the API pull, January 2015 to June 2025;
+the Hugging Face counts are kept in euvs_cases_hf as a check).
 
 Treatments: confrontation events (derived/confrontation_events.csv, main list)
-and elections (coded/elections_2014_2025.csv, round-1 dates).
+and elections (every coded/elections_*.csv, round-1 dates).
 
 Dating: GDELT's SQLDATE is the event date. Rows whose event date falls outside
 the month of the daily files they came from are dropped (they refer to past
@@ -98,7 +99,8 @@ def aggregate(cty, tot, unit):
 def add_treatments(p, data, key):
     ev = pd.read_csv(data / "derived/confrontation_events.csv")
     ev = ev[ev.list == "main"]
-    el = pd.read_csv(data / "coded/elections_2014_2025.csv")
+    el = pd.concat([pd.read_csv(f) for f in sorted((data / "coded").glob("elections_*.csv"))])
+    el = el.drop_duplicates(["country", "type", "date_round1"])
     el = el[(el.type == "parliamentary") | (el.president_powerful == 1)]
     el = el.assign(date=el.date_round1)
     for name, src in (("conf", ev), ("elec", el)):
@@ -129,9 +131,13 @@ def main():
     m = aggregate(cty, tot, "M")
     m = add_treatments(m, data, "month").merge(missing.reset_index(), on="month", how="left")
     m["gdelt_missing_days"] = m.gdelt_missing_days.fillna(0).astype(int)
-    eu = pd.read_csv(data / "derived/country_month_cases.csv").replace({"country": {"UK": "United Kingdom"}})
+    # Cases: the API pull is the source (code/16); the Hugging Face counts are kept as a check.
+    eu = pd.read_csv(data / "derived/country_month_cases_api.csv")
     eu = eu.rename(columns={"cases": "euvs_cases", "all_cases": "euvs_all", "share": "euvs_share"})
     m = m.merge(eu.assign(power="Russia"), on=["power", "country", "month"], how="left")
+    hf = pd.read_csv(data / "derived/country_month_cases.csv").replace({"country": {"UK": "United Kingdom"}})
+    hf = hf.rename(columns={"cases": "euvs_cases_hf"})[["country", "month", "euvs_cases_hf"]]
+    m = m.merge(hf.assign(power="Russia"), on=["power", "country", "month"], how="left")
     m.to_csv(data / "derived/panel_month.csv", index=False)
 
     w = aggregate(cty, tot, "W")
