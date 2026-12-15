@@ -62,6 +62,13 @@ MIT). GDELT: public.
 rules, (ii) code the elections held in that period, and (iii) commit both and record the
 commit hash here. The coders are told not to open EUvsDisinfo.
 
+Done on 15 December 2026, commit `58057e14d64ad05de1fce3b5be2d44f549e9fc6e`. Two coders
+(AI agents with web search, told not to open EUvsDisinfo or any fact-check database)
+checked the 55 acts already coded for the new period and searched for missing ones. They
+added 27 acts and 33 corrections, and coded 11 new elections (`data/coded/elections_2026.csv`).
+After the 30-day merge rule there are 76 Russia events in the new period (50 before the
+check). Events before June 2025 are unchanged.
+
 ## Part 3. Variables
 
 **3.1 Unit.** Country-month. 29 countries (EU-27, United Kingdom, Norway). January 2015
@@ -101,9 +108,16 @@ Nyström (2025, Uppsala thesis) regress EUvsDisinfo case counts on elections.
   locating the database's filter controls on 15 December 2026, we saw the titles and
   dates of about five cases from early December 2026 (outside the analysis window). We
   saw no countries, tags or counts.
-- If the pull is made before this registration is submitted, the pull script prints
-  only counts, the date range and the file hash. No case content, country or tag is
-  viewed until the registration is submitted.
+- The pull was made on 15 December 2026, after the treatments were frozen (2.3): 1,600
+  cases dated 25 December 2024 to 8 December 2026, SHA-256 `64d65b62…a68` (full hash in
+  `MANIFEST.txt`). The script printed only counts, dates and the hash.
+- Checks on the overlap months only (January to June 2025, already seen): the pull has
+  at least as many cases as the Hugging Face copy in every month, and for the 891 cases
+  in both, the tags, countries and months agree exactly.
+- One fact about the new period is known: it holds 614 cases in total (about 36 a month,
+  against about 155 a month in early 2025). We do not know why. It could be a real fall
+  in the database's output or an incomplete index. We saw no counts by country, month or
+  tag. The smaller number lowers the power of H2; a null on H2b is weak evidence.
 - Russian state outlet data from GDELT: we analysed article counts; we have not built or
   viewed the outcomes of test S1.
 
@@ -134,6 +148,16 @@ gets two sets of bins, one for events dated before 1 July 2025 and one for event
   supported if p < 0.05.
 - Events late in the window have incomplete post-event bins; bins with no data are not
   estimated.
+- **Inference for H2 is by randomisation inference**, not by clustered standard errors.
+  Each event dated from 1 July 2025 is moved to a random month of the new window (July
+  2025 to November 2026) in the same country; events before July 2025 stay fixed. We
+  refit the model 1,000 times (seed 2026). The one-sided p-value is (1 + number of draws
+  with a contrast at least as large as observed) / (1 + number of draws). Clustered
+  one-sided p-values are reported as secondary.
+- Why: on 40 synthetic datasets with no true effect (`--synthetic`), the clustered test
+  for H2a rejected at 0.05 in 20% of runs, because few units are treated in the new
+  period. H1 rejected in 2.5% to 10% of runs, close to the nominal 5%, so H1 keeps
+  clustered standard errors. The calibration scripts are in the repository.
 
 **5.4 Effect size.** Percentage change (Poisson) and percentage points (WLS), with 95%
 confidence intervals.
