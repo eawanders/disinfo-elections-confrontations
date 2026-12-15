@@ -41,8 +41,11 @@ confronting state?
    - 6 January 2015 to 15 July 2025: Hugging Face copy `NLP-UniBW/eu_vs_disinfo`,
      revision `979d1a1f…`, SHA-256 `f2ff6353…` (validated against a second scrape: 99.4%
      of cases match).
-   - 1 July 2025 to 30 November 2026: a manual export from the official site, to be made
-     **after** this registration. We will record the export date, method and file hash.
+   - 1 July 2025 to 30 November 2026: pulled from the official EUvsDisinfo MCP server
+     (`mcp.euvsd.info`, tool `cases`; access granted by the EUvsDisinfo team) with
+     `code/13_pull_euvsdisinfo_mcp.py`, after the treatments are committed (2.3). The
+     pull also covers January to June 2025, to check that its fields match the
+     Hugging Face copy. We record the pull date and the file hash (`MANIFEST.txt`).
 2. **Confrontations** (our coding): dated public acts by a sample government aimed at
    Russia. Rules: `data/raw/confrontations_coding/RULES.md`. 288 events, 2015 to June
    2025; a random audit of 55 events confirmed 87% exactly.
@@ -94,7 +97,13 @@ Nyström (2025, Uppsala thesis) regress EUvsDisinfo case counts on elections.
 - For H1 we have seen the **overall** frequency of each tag in the whole database (for
   example, Anti-Russian 2,406 cases, Russophobia 1,306). We have **not** seen tag counts
   by country, by month, or around any event.
-- We have not seen any case published after 15 July 2025.
+- We have not seen any case published after 15 July 2025, with one exception: while
+  locating the database's filter controls on 15 December 2026, we saw the titles and
+  dates of about five cases from early December 2026 (outside the analysis window). We
+  saw no countries, tags or counts.
+- If the pull is made before this registration is submitted, the pull script prints
+  only counts, the date range and the file hash. No case content, country or tag is
+  viewed until the registration is submitted.
 - Russian state outlet data from GDELT: we analysed article counts; we have not built or
   viewed the outcomes of test S1.
 
