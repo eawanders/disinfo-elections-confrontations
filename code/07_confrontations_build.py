@@ -22,7 +22,7 @@ import pandas as pd
 POWERS = ["russia", "china"]  # Turkey dropped from scope, 10 Dec 2026; its first-pass list is kept in the scratch folder only
 CODES = {"EXP", "ATT", "BAN", "REC", "LEG", "BLK", "MIL"}
 FIXABLE = {"date", "code", "wave", "date_confidence", "source_status", "source_url", "parliament_vote",
-           "description"}
+           "description", "notes", "n_expelled"}
 MERGE_DAYS = 30
 
 
@@ -46,6 +46,9 @@ def load(in_dir, power):
                 continue
             if c.field not in FIXABLE:
                 print(f"  {power}: unknown correction field {c.field!r}, not applied")
+                continue
+            if c.field == "notes":  # notes corrections add to the notes, never replace them
+                acts.loc[hit, "notes"] += f" [NOTE ADDED: {c.correct_value}]"
                 continue
             acts.loc[hit, c.field] = c.correct_value
             acts.loc[hit, "notes"] += f" [CORRECTED {c.field}: {c.reason}]"

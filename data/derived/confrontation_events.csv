@@ -126,11 +126,13 @@ Russia,Austria,2023-02-02,1,EXP,,0,0,0,0,0,0,"Foreign Ministry orders 4 Russian 
 Russia,Austria,2024-03-13,2,EXP+LEG,,0,0,0,0,0,0,Foreign Ministry declares 2 Russian embassy diplomats personae non gratae (to leave by 19 March). On 29 March former int | Authorities arrest former BVT intelligence officer Egisto Ott on suspicion of spying for Russia (phone data of senior in,main
 Russia,Austria,2025-08-29,1,LEG,,0,0,0,0,0,0,Vienna prosecutors bring a criminal case (indictment) against Egisto Ott for corruption and spying for Russia.,main
 Russia,Austria,2025-09-30,1,EXP,,0,0,0,0,0,0,Austria expels a Russian diplomat suspected of obtaining company secrets from oil company OMV.,main
-Russia,Austria,2026-05-03,2,EXP+LEG,,0,0,0,0,0,0,"Austria expels 3 members of the Russian embassy over suspected signals intelligence (satellite dishes on Russian diploma | Vienna court convicts Egisto Ott of spying for Russia (helping Russia hunt opponents, selling state laptops and phones a",main
+Russia,Austria,2026-05-04,2,EXP+LEG,,0,0,0,0,0,0,"Austria expels 3 members of the Russian embassy over suspected signals intelligence (satellite dishes on Russian diploma | Vienna court convicts Egisto Ott of spying for Russia (helping Russia hunt opponents, selling state laptops and phones a",main
+Russia,Austria,2026-10-23,1,EXP,,0,0,0,0,0,0,Foreign ministry declares four Vienna-based Russian diplomats personae non gratae (three from the embassy under Art. 9 V,main
 Russia,Belgium,2018-03-27,1,EXP,skripal_2018,1,0,0,0,0,0,Belgian government decides to expel one Russian diplomat over the Salisbury attack.,main
 Russia,Belgium,2022-03-29,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Wilmes announces the expulsion of 21 Russian diplomats from the Brussels embassy and Antwerp consulate ,main
 Russia,Belgium,2023-03-09,1,REC,,0,1,0,0,0,0,Chamber of Representatives adopts a resolution recognising the Holodomor as genocide.,main
-Russia,Belgium,2026-02-28,1,BAN,,0,0,0,0,0,1,"Belgian special forces, with French helicopter support, seize the suspected Russian shadow-fleet tanker Ethera in the Be",main
+Russia,Belgium,2026-03-01,1,BAN,,0,0,0,0,0,1,"Belgian special forces, with French helicopter support, seize the suspected Russian shadow-fleet tanker Ethera in the Be",main
+Russia,Belgium,2026-06-29,1,LEG,,0,0,0,0,0,1,Federal Prosecutor's Office discloses the 29 May arrest of a 46-year-old man (held in pre-trial detention) for passing s,main
 Russia,Bulgaria,2015-09-08,1,BAN,,0,0,0,0,0,0,Foreign Ministry announces it has refused overflight permits for Russian military transport aircraft bound for Syria (1-,main
 Russia,Bulgaria,2019-09-10,2,BAN+LEG,,0,0,0,0,0,0,"Prosecutors charge Nikolai Malinov, head of the National Russophile Movement, with spying for Russia; chief prosecutor a | Bulgaria bans entry to Konstantin Malofeev.",main
 Russia,Bulgaria,2019-10-28,2,BAN+EXP,,0,0,0,0,0,0,Prosecutors announce espionage investigation of a first secretary at the Russian embassy; foreign ministry asks Russia t | Bulgaria refuses a visa to the incoming Russian defence attache.,main
@@ -150,7 +152,7 @@ Russia,Croatia,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Croatia expels 1 Russia
 Russia,Croatia,2022-04-11,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry orders 18 Russian diplomats and 6 administrative staff to leave Croatia over Russia's aggression agains,main
 Russia,Croatia,2023-06-28,1,REC,,0,1,0,0,0,0,Sabor unanimously adopts declaration recognising the Holodomor as genocide (government backed the motion on 15 Jun 2023),main
 Russia,Cyprus,2022-03-05,1,BAN,,0,0,0,0,0,1,"Cyprus denies Russian navy ships access to its ports, scrapping the arrangement with Moscow on naval port calls.",main
-Russia,Cyprus,2026-11-22,1,EXP,,0,0,0,0,0,1,Cypriot officials confirm (to Politico and Ant1) that Cyprus expelled two Russian diplomats suspected of espionage after,main
+Russia,Cyprus,2026-11-22,1,EXP,,0,0,0,1,0,1,Cypriot officials confirm (to Politico and Ant1) that Cyprus expelled two Russian diplomats suspected of espionage after,main
 Russia,Czech Republic,2018-03-26,1,EXP,skripal_2018,1,0,0,1,0,0,Czech Republic expels 3 Russian diplomats (PM Babis: undeclared intelligence officers) in solidarity with UK over Skripa,main
 Russia,Czech Republic,2020-06-05,1,EXP,,0,0,0,0,0,0,PM Babis and FM Petricek announce expulsion of 2 Russian embassy staff over the fabricated ricin-plot report sent to Cze,main
 Russia,Czech Republic,2021-04-17,1,EXP,vrbetice_2021,1,0,0,0,0,0,PM Babis attributes the 2014 Vrbetice ammunition-depot explosions to GRU unit 29155 and expels 18 Russian embassy staff;,main
@@ -172,6 +174,7 @@ Russia,Denmark,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Kofod
 Russia,Denmark,2023-09-01,1,EXP,,0,0,0,0,0,0,Foreign Ministry orders Russia to cut its Copenhagen embassy to 5 diplomats and 20 administrative/technical staff by 29 ,main
 Russia,Denmark,2024-06-11,1,LEG,,0,0,0,0,0,0,Danish authorities announce the arrest of a Russian national suspected of espionage.,main
 Russia,Denmark,2025-12-18,1,ATT,,0,0,0,0,0,0,Danish Defence Intelligence Service formally attributes to Russia a 2024 cyberattack on a water utility and DDoS attacks,main
+Russia,Denmark,2026-10-20,1,LEG,,0,0,0,0,0,1,Two Ukrainian nationals arrested 19 Oct in Norresundby for photographing counter-drone maker MyDefence are charged with ,main
 Russia,Denmark,2026-11-20,1,EXP,,0,0,0,0,0,0,"Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper ""Kyivstoner"" (PET arrests); Foreign Minister Rasmu",main
 Russia,Estonia,2016-02-23,1,LEG,,0,0,0,0,0,0,"State Prosecutor's Office reports three men convicted of spying for Russian services: Maxim Gruzdev (4 years, mid-Feb 20",main
 Russia,Estonia,2017-05-26,1,EXP,,0,0,0,0,0,0,Foreign Ministry expels two Russian consuls: Narva consul general Dmitry Kazennov and consul Andrey Surgaev.,main
@@ -195,6 +198,7 @@ Russia,Estonia,2024-05-06,1,REC,,0,1,0,0,0,1,Riigikogu adopts statement declarin
 Russia,Estonia,2024-09-05,1,ATT,,0,0,0,0,0,0,"Estonia (Foreign Ministry, ISS, prosecutors) attributes the 2020 cyberattacks on Estonian ministries to GRU Unit 29155; ",main
 Russia,Estonia,2025-03-26,1,BAN,,0,1,0,0,0,1,Riigikogu amends the constitution to remove local-election voting rights of Russian and Belarusian citizens; on 9 Apr pa,main
 Russia,Estonia,2025-08-13,1,EXP,,0,0,0,0,0,0,Foreign Ministry declares a First Secretary of the Russian embassy persona non grata for undermining the constitutional ,main
+Russia,Estonia,2025-09-17,1,BAN,,0,1,0,0,0,1,"Riigikogu passes the amended Churches and Congregations Act unchanged for the third time (63-15), over two presidential ",main
 Russia,Estonia,2025-11-04,1,LEG,,0,0,0,0,0,1,ISS detains pro-Kremlin blogger Oleg Besedin on suspicion of non-violent activity against Estonia in cooperation with Ru,main
 Russia,Estonia,2026-01-13,1,BAN,,0,0,0,0,0,0,"Interior Ministry announces first entry bans on 261 Russian combatants who fought in Ukraine (more than 1,000 further ba",main
 Russia,Estonia,2026-09-29,1,ATT,,0,0,0,0,0,0,Foreign Minister Tsahkna publicly attributes the August 2026 arson at Milrem Robotics in Tallinn to Russian special serv,main
@@ -215,9 +219,13 @@ Russia,France,2023-05-17,2,ATT+REC,,0,0,0,0,0,0,"Senate adopts a resolution reco
 Russia,France,2023-11-09,1,ATT,,0,0,0,0,0,1,Foreign Ministry condemns the Russian RRN/Doppelganger network for artificially amplifying and first spreading images of,main
 Russia,France,2024-02-12,1,ATT,,0,0,0,0,0,1,"VIGINUM/SGDSN and the Foreign Minister expose 'Portal Kombat', a coordinated network of at least 193 pro-Russian propaga",main
 Russia,France,2025-04-29,1,ATT,,0,0,0,0,0,0,Foreign Ministry formally attributes a series of cyber attacks on French entities since 2021 (and the 2017 Macron campai,main
-Russia,France,2025-09-30,1,BAN,,0,0,0,0,0,1,French naval forces board and seize the shadow-fleet tanker Boracay off Saint-Nazaire. Further French seizures followed:,main
+Russia,France,2025-10-01,1,BAN,,0,0,0,0,0,1,French navy boards and detains the shadow-fleet tanker Boracay (sailed from Primorsk) off Saint-Nazaire; captain and fir,main
 Russia,France,2025-11-25,1,LEG,,0,0,0,0,0,0,French authorities arrest three people in Paris suspected of spying and acting for Russia (linked to the association SOS,main
-Russia,France,2026-02-14,1,ATT,navalny_2026,1,0,0,0,0,0,"France, with the UK, Sweden, Germany and the Netherlands, issues a joint statement that Alexei Navalny was poisoned with",main
+Russia,France,2026-01-22,2,ATT+BAN,navalny_2026,1,0,0,0,0,0,"French navy, with UK intelligence, boards and diverts the sanctioned shadow-fleet tanker Grinch (from Murmansk, false Co | France, with the UK, Sweden, Germany and the Netherlands, issues a joint statement that Alexei Navalny was poisoned with",main
+Russia,France,2026-03-20,1,BAN,,0,0,0,0,0,0,"French navy boards and seizes the shadow-fleet tanker Deyna (Mozambique false flag, from Murmansk) in the western Medite",main
+Russia,France,2026-06-01,1,BAN,,0,0,0,0,0,0,"Macron announces that the French navy, backed by the UK, boarded the sanctioned tanker Tagor (false Cameroon flag, from ",main
+Russia,France,2026-07-13,1,ATT,,0,0,0,0,0,0,Foreign ministry issues national statement attributing malicious cyber espionage against France to the FSB 16th Centre (,main
+Russia,France,2026-10-12,1,BAN,,0,0,0,1,0,0,"Macron announces French navy interception of the EU-sanctioned shadow-fleet tanker DF Peak (Benin flag, ex-Kaliningrad) ",main
 Russia,Germany,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Germany expels 4 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
 Russia,Germany,2019-12-04,1,EXP,,0,0,0,0,0,0,Foreign Office expels 2 Russian embassy staff as the federal prosecutor takes over the Tiergarten (Khangoshvili) murder ,main
 Russia,Germany,2020-05-13,1,ATT,,0,0,0,0,0,0,"Chancellor Merkel tells the Bundestag there is ""hard evidence"" of Russian involvement in the 2015 Bundestag hack; an arr",main
@@ -235,9 +243,10 @@ Russia,Germany,2023-05-31,1,EXP,,0,0,0,0,0,0,"Foreign Office withdraws consent f
 Russia,Germany,2023-08-15,1,LEG,,0,0,1,0,0,0,An employee of the Bundeswehr procurement office (Thomas H.) is arrested after offering his services to Russia at its em,main
 Russia,Germany,2024-04-18,2,ATT+LEG,apt28_2024,1,0,0,0,0,0,Federal prosecutor announces the arrest in Bayreuth of two German-Russian nationals accused of plotting sabotage of mili | Foreign Minister Baerbock and the federal government attribute the 2023 cyberattack on the SPD party executive's e-mail ,main
 Russia,Germany,2025-12-12,1,ATT,,0,0,0,0,0,0,Federal government formally attributes a 2024 cyberattack on German air traffic control to GRU group APT28 and an electi,main
-Russia,Germany,2026-01-22,2,ATT+EXP,navalny_2026,1,0,0,0,0,0,"Germany expels a Russian embassy diplomat the day after the arrest in Berlin (21 Jan) of a German-Ukrainian citizen susp | Germany joins the UK, Sweden, France and the Netherlands in announcing that laboratory analysis shows Alexei Navalny was",main
-Russia,Germany,2026-04-28,1,LEG,,0,0,0,0,0,0,A Kazakh national is arrested in Germany on suspicion of spying for Russia (federal prosecutor).,main
-Russia,Germany,2026-09-01,1,EXP,,0,0,0,0,0,0,Federal government holds Russian state agencies responsible for the attempted drone attack at Leipzig/Halle airport (4 A,main
+Russia,Germany,2026-01-21,2,ATT+EXP,navalny_2026,1,0,0,0,0,0,"Germany expels a Russian embassy diplomat the day after the arrest in Berlin (21 Jan) of a German-Ukrainian citizen susp | Germany joins the UK, Sweden, France and the Netherlands in announcing that laboratory analysis shows Alexei Navalny was",main
+Russia,Germany,2026-04-29,1,LEG,,0,0,0,0,0,0,A Kazakh national is arrested in Germany on suspicion of spying for Russia (federal prosecutor).,main
+Russia,Germany,2026-09-01,1,EXP,,0,0,0,0,0,0,Federal government (Interior Minister Dobrindt) establishes Russian responsibility for the attempted drone attack at Lei,main
+Russia,Germany,2026-10-22,1,LEG,,0,0,0,0,0,0,"Federal prosecutors announce arrest in Brandenburg of Ukrainian national Vadym Y., accused of spying for Russian intelli",main
 Russia,Greece,2018-07-11,1,EXP,,0,0,0,0,0,0,Greece expels 2 Russian diplomats and bars entry to 2 others over attempts to undermine the Prespa (Macedonia name) agre,main
 Russia,Greece,2022-04-06,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry declares 12 members of Russian diplomatic and consular missions personae non gratae.,main
 Russia,Hungary,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Foreign ministry announces expulsion of 1 Russian diplomat (said to conduct intelligence activity) in solidarity with th,main
@@ -270,9 +279,10 @@ Russia,Latvia,2024-03-27,1,EXP,,0,0,0,0,0,0,Foreign Minister declares one Russia
 Russia,Latvia,2024-05-23,1,LEG,,0,0,0,0,0,0,State Security Service (VDD) announces it has asked prosecutors (10 May) to charge a Russian citizen with spying on Latv,main
 Russia,Latvia,2025-03-18,1,BAN,,0,0,0,0,0,1,Government bans pedestrian and non-motorised crossings at border checkpoints with Russia and Belarus from 19 Mar 2025.,main
 Russia,Latvia,2025-09-17,1,LEG,,0,0,0,0,0,0,State Security Service (VDD) announces arrest of a Latvian citizen suspected of spying for Russia (held since late Augus,main
-Russia,Latvia,2025-11-03,1,LEG,,0,0,0,0,0,0,Authorities announce arrest of a Latvian national suspected of spying for Russia.,main
+Russia,Latvia,2025-10-27,1,LEG,,0,0,0,0,0,0,VDD announces it asked prosecutors (17 Oct) to charge four people for arson against a defence company and surveillance o,main
+Russia,Latvia,2026-01-08,1,LEG,,0,0,0,0,0,0,VDD announces it asked prosecutors (30 Dec 2025) to charge a Latvian citizen detained 27 Aug 2025 for collecting informa,main
 Russia,Latvia,2026-03-12,1,LEG,,0,0,0,0,0,0,VDD asks prosecutors to charge two individuals for the August 2025 arson of railway relay cabinets and a locomotive carr,main
-Russia,Latvia,2026-07-06,1,LEG,,0,0,0,0,0,0,VDD asks prosecutors to charge four persons with espionage on behalf of Russia.,main
+Russia,Latvia,2026-07-06,1,LEG,,0,0,0,0,0,0,VDD asks prosecutors to charge four persons with espionage on behalf of Russia; on 23 July 2026 (within 30 days) the Sae,main
 Russia,Lithuania,2015-04-15,2,BAN+LEG,,0,0,1,0,0,1,"Radio and Television Commission suspends RTR Planeta rebroadcasts for three months for propagating violence and instigat | Prosecutor General's Office announces the detention of a Russian citizen, an FSB employee (later named as Nikolai Filipc",main
 Russia,Lithuania,2016-11-16,1,BAN,,0,0,0,1,1,0,"Radio and Television Commission (RTCL) suspends retransmission of the Russian channel RTR Planeta, including online, for",main
 Russia,Lithuania,2017-07-07,1,LEG,,0,0,0,0,0,0,"Vilnius Regional Court convicts Russian FSB officer Nikolai Filipchenko (arrested April 2015) of espionage, including at",main
@@ -293,7 +303,10 @@ Russia,Lithuania,2024-03-13,1,ATT,,0,0,0,0,0,1,State Security Department (VSD) s
 Russia,Lithuania,2024-12-09,2,BAN+LEG,,0,0,0,0,0,1,"Prosecutors announce the arrest of a Homeland Union (Conservative) party member on charges of spying for the GRU; on 19  | Seimas bans citizens of Russia, Belarus and China from serving in the Lithuanian armed forces and the Riflemen's Union.",main
 Russia,Lithuania,2025-03-17,1,ATT,,0,0,0,0,0,0,Prosecutors announce that the May 2024 arson at the Vilnius IKEA store was a terrorist act directed by Russian military ,main
 Russia,Lithuania,2025-09-16,1,LEG,,0,0,0,0,0,0,Prosecutors charge 15 people with terrorism offences over the 2024 incendiary parcel plot (DHL/DPD parcels sent from Vil,main
-Russia,Lithuania,2026-01-16,1,ATT,,0,0,0,0,0,0,Prosecutors and criminal police announce charges against a multinational group for an attempted 2024 arson attack on a L,main
+Russia,Lithuania,2026-01-16,1,LEG,,0,0,0,0,0,0,Prosecutors and criminal police announce charges against a multinational group for an attempted 2024 arson attack on a L,main
+Russia,Lithuania,2026-05-22,1,BAN,,0,0,0,0,0,0,Migration Department announces it will add nearly 600 more Russians involved in the war against Ukraine to Lithuania's p,main
+Russia,Lithuania,2026-07-24,1,LEG,,0,0,0,0,0,1,Prosecutor General's Office announces a pretrial investigation (opened on State Security Department intelligence) into a,main
+Russia,Lithuania,2026-10-14,1,BAN,,0,0,0,0,0,1,"Government approves national asset freezes on Russian businessmen Alisher Usmanov and Mikhail Fridman, in force until en",main
 Russia,Luxembourg,2022-04-06,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign Minister Asselborn announces that one diplomat of the Russian embassy is declared persona non grata.,main
 Russia,Luxembourg,2023-06-13,1,REC,,0,1,0,0,0,0,Chamber of Deputies adopts a resolution recognising the Holodomor as genocide.,main
 Russia,Malta,2016-10-27,1,BAN,,0,0,0,0,0,0,"Malta withdraws permission for a Russian Navy replenishment tanker, accompanying the Admiral Kuznetsov carrier group bou",main
@@ -311,6 +324,7 @@ Russia,Netherlands,2023-07-07,1,REC,,0,1,0,0,0,0,House of Representatives recogn
 Russia,Netherlands,2025-05-27,1,ATT,,0,0,0,0,0,0,"AIVD and MIVD attribute the September 2024 hack of the Dutch police and other intrusions to a newly identified, very lik",main
 Russia,Netherlands,2025-09-26,1,LEG,,0,0,0,0,0,1,Dutch prosecutors announce the detention of two 17-year-olds suspected of spying for pro-Russian hackers near Europol an,main
 Russia,Netherlands,2026-02-14,1,ATT,navalny_2026,1,0,0,0,0,0,"The Netherlands, with the UK, Sweden, France and Germany, issues a joint statement that Alexei Navalny was poisoned with",main
+Russia,Netherlands,2026-07-10,1,ATT,,0,0,0,0,0,0,AIVD and MIVD disclose that Russian actors compromised cameras along routes used for military shipments to Ukraine; on 1,main
 Russia,Norway,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Norway expels 1 Russian diplomat(s) in solidarity with the UK over the Salisbury (Skripal) poisoning.,main
 Russia,Norway,2018-09-23,1,LEG,,0,0,0,1,0,0,"PST arrests Mikhail Bochkarev, a Russian Federation Council staff member, at Oslo airport (21 Sept) on suspicion of ille",main
 Russia,Norway,2020-08-19,1,EXP,,0,0,0,0,0,0,Norway expels a Russian diplomat (embassy trade section) after PST arrested a Norwegian DNV GL employee on 15 Aug for pa,main
@@ -322,7 +336,7 @@ Russia,Norway,2023-04-13,1,EXP,,0,0,0,0,0,0,Norway declares 15 Russian intellige
 Russia,Norway,2024-05-23,1,BAN,,0,0,0,0,0,0,Government announces that Russian citizens travelling for tourism and other non-essential purposes will be refused entry,main
 Russia,Norway,2024-11-20,1,LEG,,0,0,0,0,0,0,A security guard at the US embassy in Oslo is arrested on suspicion of spying for Russia and Iran (PST).,main
 Russia,Norway,2025-07-07,1,BAN,,0,0,0,0,0,1,"Government lists Russian fishing companies Norebo JSC and Murman Seafood under Norway's national sanctions regulation, b",main
-Russia,Norway,2025-08-13,1,ATT,,0,0,0,0,0,1,PST chief Beate Gangas publicly attributes the April 2025 hacking of a dam in Bremanger to Russian (pro-Russian) hackers,main
+Russia,Norway,2025-08-13,1,ATT,,0,0,0,0,0,1,PST chief Beate Gangaas publicly attributes the April 2025 hacking of a dam in Bremanger to pro-Russian cyber actors - f,main
 Russia,Poland,2015-04-24,1,BAN,,0,0,0,0,0,0,Foreign Ministry announces it will deny entry to the Russian Night Wolves motorcycle club (diplomatic note to Russian em,main
 Russia,Poland,2016-05-18,1,LEG,,0,0,0,0,0,0,"Internal Security Agency (ABW) detains Mateusz Piskorski, leader of pro-Russian Zmiana party, on suspicion of espionage ",main
 Russia,Poland,2016-07-04,1,BAN,,0,0,0,0,0,1,Poland suspends the local border traffic regime with Russia's Kaliningrad region (never restored).,main
@@ -342,12 +356,19 @@ Russia,Poland,2024-04-18,1,LEG,,0,0,0,0,0,0,Prosecutors announce arrest and char
 Russia,Poland,2024-05-20,1,LEG,,0,0,0,0,0,0,"PM Tusk announces nine people arrested and charged with sabotage (arson, beatings) carried out in Poland on behalf of Ru",main
 Russia,Poland,2024-10-22,1,EXP,,0,0,0,0,0,0,"FM Sikorski withdraws consent for the Russian consulate-general in Poznan and declares its staff unwelcome, attributing ",main
 Russia,Poland,2025-05-11,1,EXP,,0,0,0,0,0,0,PM Tusk formally attributes the May 2024 Marywilska 44 shopping-centre fire in Warsaw to arson ordered by Russian servic,main
-Russia,Poland,2025-11-18,1,EXP,,0,0,0,0,0,0,PM Tusk attributes the 15-16 Nov 2025 Warsaw-Lublin railway sabotage to two Ukrainians working for Russian intelligence ,main
+Russia,Poland,2025-07-29,1,LEG,,0,0,0,0,0,1,"PM Tusk announces that 32 people (a Pole, Russians, Ukrainians, Belarusians) have been detained on suspicion of coordina",main
+Russia,Poland,2025-09-10,1,ATT,,0,0,0,0,0,1,PM Tusk tells the Sejm that 19 overnight airspace violations were an 'unprecedented violation of Polish airspace by the ,main
+Russia,Poland,2025-10-21,1,EXP,,0,0,0,0,0,0,On 21 Oct 2025 Tusk announces eight people detained for preparing sabotage for Russia (55 arrests for Russian intelligen,main
+Russia,Poland,2025-12-02,1,LEG,,0,0,0,0,0,0,National Prosecutor's Office charges in absentia Russian national Michail Mirgorodski with organising an espionage and s,main
 Russia,Poland,2026-01-13,1,ATT,,0,0,0,0,0,1,Digital affairs minister Gawkowski attributes the late-Dec 2025 cyberattack on Poland's energy grid to Russian sabotage;,main
+Russia,Poland,2026-02-17,1,LEG,,0,0,0,0,0,0,Prosecutors announce indictment of a 29-year-old Polish man (detained June 2025) for passing information on military and,main
+Russia,Poland,2026-04-16,1,LEG,,0,0,0,0,0,0,"Poznan district prosecutors and the Territorial Defence Force announce that a WOT soldier (detained March 2026, member o",main
+Russia,Poland,2026-05-20,1,LEG,,0,0,0,0,0,0,Minister Siemoniak and the National Prosecutor's Office announce that ABW detained (12 May) and prosecutors charged thre,main
 Russia,Poland,2026-08-13,1,LEG,,0,0,0,0,0,0,PM Tusk announces ABW detention (7 Aug) and charging of a Russian citizen recruited by Russian intelligence to kill a US,main
-Russia,Poland,2026-10-12,2,ATT+LEG,,0,0,0,0,0,0,"Security-services minister Siemoniak formally attributes the Sept 2026 arson at a Starlink ground station in Poland to R | ABW and National Prosecutor's Office announce six people (five Poles, one Russian) detained and charged over illegal exp",main
+Russia,Poland,2026-10-12,2,ATT+LEG,,0,0,0,0,0,0,"Security-services minister Siemoniak formally attributes the 23 Sep 2026 arson at a Starlink ground station in Poland to | ABW and National Prosecutor's Office announce six people (five Poles, one Russian) detained and charged over illegal exp",main
 Russia,Portugal,2017-03-02,1,REC,,0,1,0,0,0,0,Assembly of the Republic adopts Voto de Condenação n.º 233/XIII recognising the 1932-33 Holodomor as genocide of Ukraini,main
 Russia,Portugal,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Portugal declares 10 Russian embassy staff personae non gratae.,main
+Russia,Portugal,2026-02-18,1,LEG,,0,0,0,0,0,1,Prosecutor General's Office announces attempted-espionage charge against a 23-year-old who stole NATO and Swedish navy d,main
 Russia,Romania,2018-03-26,1,EXP,skripal_2018,1,0,0,0,0,0,Foreign ministry announces expulsion of 1 Russian diplomat in solidarity with the UK over the Skripal poisoning.,main
 Russia,Romania,2021-04-26,1,EXP,vrbetice_2021,1,0,0,0,0,0,"Foreign ministry declares Russian deputy military attache Alexei Grichayev persona non grata, in solidarity with the Cze",main
 Russia,Romania,2022-04-05,1,EXP,invasion_2022,1,0,0,0,0,0,Foreign ministry declares 10 Russian embassy diplomats personae non gratae for activities breaching the Vienna Conventio,main
@@ -356,8 +377,10 @@ Russia,Romania,2023-06-08,1,EXP,,0,0,0,0,0,0,Foreign ministry orders Russia to c
 Russia,Romania,2024-05-24,1,EXP,,0,0,0,0,0,0,DIICOT prosecutors announce the arrest of a Romanian man suspected of spying for Moscow since 2022 (sending photos of Ro,main
 Russia,Romania,2024-12-04,1,ATT,,0,0,0,1,0,1,President Iohannis declassifies Supreme Defence Council (CSAT) intelligence documents stating Romania was the target of ,main
 Russia,Romania,2025-03-05,1,EXP,,0,0,0,0,0,0,"Foreign ministry declares Russia's military, air and naval attache Victor Makovskiy and his deputy Evgeny Ignatiev perso",main
+Russia,Romania,2025-10-21,1,ATT,,0,0,0,0,0,0,"SRI (with DIICOT, police and military intelligence) announces it foiled a plot by two Ukrainians, 'directly coordinated ",main
 Russia,Romania,2026-05-29,1,EXP,,0,0,0,0,0,0,"After a Russian drone hit an apartment block in Galati, President Dan announces (after CSAT meeting) that the Russian co",main
 Russia,Romania,2026-07-27,1,EXP,,0,0,0,0,0,0,"After repeated Russian drone violations of Romanian airspace, MFA declares a Russian embassy employee persona non grata ",main
+Russia,Romania,2026-09-08,1,LEG,,0,0,0,0,0,0,"DIICOT, with SRI intelligence support, announces detention of a 40-year-old Russian citizen charged with attempted sabot",main
 Russia,Romania,2026-10-26,1,ATT,,0,0,0,0,0,0,Romanian Intelligence Service (SRI) and anti-organised-crime prosecutors (DIICOT) announce that the 14 Sep 2026 fire at ,main
 Russia,Slovakia,2018-12-05,1,EXP,,0,0,0,0,0,0,PM Pellegrini announces Slovakia expelled (on 22 Nov 2018) a Russian diplomat from the military attache's office for esp,main
 Russia,Slovakia,2020-08-10,1,EXP,,0,0,0,0,0,0,Foreign ministry announces expulsion of 3 Russian embassy staff: Slovak visa misused and a serious crime committed in an,main
@@ -383,6 +406,7 @@ Russia,Sweden,2023-04-25,1,EXP,,0,0,0,0,0,0,Sweden expels 5 Russian embassy empl
 Russia,Sweden,2023-08-28,1,LEG,,0,0,0,0,0,0,"Prosecutor charges a 60-year-old Swedish-Russian man (the Nacka suspect, reported as Sergey Skvortsov) with aggravated u",main
 Russia,Sweden,2026-02-14,2,ATT+BAN,navalny_2026,1,0,0,0,0,1,"Sweden joins the UK, France, Germany and the Netherlands in announcing that laboratory analysis shows Alexei Navalny was | Swedish coast guard and police stop and detain the cargo ship Caffa for suspected false-flag sailing (6 Mar), then board",main
 Russia,Sweden,2026-04-15,1,ATT,,0,0,0,0,0,0,Civil Defence Minister Bohlin publicly attributes a foiled 2025 destructive cyberattack on a heating plant in western Sw,main
+Russia,Sweden,2026-08-10,1,ATT,,0,0,0,0,0,1,"Saepo announces it disrupted an operation planned and directed by Russia's foreign intelligence service SVR, using an ag",main
 Russia,United Kingdom,2016-01-21,1,ATT,,0,0,0,0,0,0,Litvinenko Inquiry report published; Home Secretary tells Parliament the Russian state was probably involved in the murd,main
 Russia,United Kingdom,2018-02-15,2,ATT+EXP,skripal_2018,1,0,0,0,0,0,Foreign Office publicly attributes the June 2017 NotPetya cyber attack to the Russian military. | PM May attributes the Salisbury Novichok poisoning to the Russian state and expels 23 Russian diplomats identified as un,main
 Russia,United Kingdom,2018-04-16,1,ATT,,0,0,0,0,0,0,NCSC with FBI and DHS issue joint technical alert attributing global targeting of routers and network infrastructure to ,main
@@ -400,13 +424,15 @@ Russia,United Kingdom,2023-12-07,1,ATT,,0,0,0,0,0,0,Government attributes sustai
 Russia,United Kingdom,2024-04-26,1,EXP,,0,0,0,0,0,0,Charges made public against Dylan Earl and others over a Wagner-linked arson attack in London and the Russian ambassador,main
 Russia,United Kingdom,2025-02-06,1,EXP,,0,0,0,0,0,0,Foreign Office revokes the accreditation of one Russian diplomat in reciprocal response to Russia expelling a British di,main
 Russia,United Kingdom,2025-03-12,1,EXP,,0,0,0,0,0,0,Foreign Office revokes the accreditation of one Russian diplomat and one diplomatic spouse after Russia expelled two Bri,main
-Russia,United Kingdom,2025-07-18,1,ATT,,0,0,0,0,0,0,"Government sanctions three GRU units and 18 officers and attributes a sustained cyber campaign to them, including X-Agen",main
+Russia,United Kingdom,2025-07-18,1,ATT,,0,0,0,0,0,0,Government sanctions three GRU units and 18 individuals (incl. African Initiative figures) and attributes a sustained ca,main
 Russia,United Kingdom,2025-09-18,1,LEG,,0,0,0,0,0,0,Counter-terrorism police announce arrest of three people in Essex on suspicion of assisting Russian intelligence (Nation,main
 Russia,United Kingdom,2025-10-23,1,LEG,,0,0,0,0,0,0,Metropolitan Police announce arrest of three men in London on suspicion of assisting Russia's foreign intelligence servi,main
 Russia,United Kingdom,2025-12-04,1,ATT,,0,0,0,0,0,0,"Following the Dawn Sturgess Inquiry report, the government holds the GRU and President Putin responsible for the Salisbu",main
 Russia,United Kingdom,2026-02-02,2,ATT+EXP,navalny_2026,1,0,0,0,0,0,"Foreign Office revokes the accreditation of one Russian diplomat in reciprocal response to Russia expelling a British di | UK, with Sweden, France, Germany and the Netherlands, announces that laboratory analysis shows Russia poisoned Alexei Na",main
-Russia,United Kingdom,2026-07-13,1,ATT,,0,0,0,0,0,1,"UK, alongside the EU, attributes a failed cyber attack on Poland's energy grid to FSB Centre 16 and sanctions GRU cyber ",main
+Russia,United Kingdom,2026-04-29,1,EXP,,0,0,0,0,0,0,Foreign Office summons the Russian ambassador and revokes the accreditation of a Russian diplomat in reciprocal response,main
+Russia,United Kingdom,2026-07-13,1,ATT,,0,0,0,0,0,1,"UK, together with EU member states, attributes the cyber attack on Poland's energy grid to FSB Centre 16 and sanctions 2",main
 Russia,United Kingdom,2026-09-09,1,LEG,,0,0,0,0,0,0,CPS and counter-terrorism police announce charges against Joshua Cammidge for assisting the GRU Volunteer Corps and prep,main
+Russia,United Kingdom,2026-11-10,1,LEG,,0,0,0,0,0,1,"Metropolitan Police counter-terrorism command, working with the FBI and US military, arrests a 41-year-old US soldier ne",main
 China,France,2019-04-25,1,MIL,,0,0,0,0,0,0,French frigate Vendémiaire's Taiwan Strait transit becomes public; China accuses France of illegal entry.,mil_check
 China,Germany,2021-08-02,1,MIL,,0,0,0,0,0,0,"Frigate Bayern deploys to the Indo-Pacific including the South China Sea, the first German warship there in about two de",mil_check
 China,Germany,2024-09-13,1,MIL,,0,0,0,1,0,0,"Frigate Baden-Württemberg and supply ship Frankfurt am Main transit the Taiwan Strait, the first German transit in 22 ye",mil_check
