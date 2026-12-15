@@ -52,6 +52,7 @@ months before to 6 months after each event (reference: months -12 to -7).
 | 16 | `16_cases_from_api.py` | full API pull | `derived/country_month_cases_api.csv` (to June 2025; feeds step 8) |
 | 14 | `14_prereg_tests.py` | full API pull + treatments | pre-registered tests H1 and H2 → `derived/prereg_results.csv` |
 | 15 | `15_s1_gdelt.py` | `raw/gdelt_events/` + treatments | pre-registered secondary test S1 → `derived/prereg_s1.csv` |
+| 17 | `17_paper_exports.py` | results of steps 9 and 14 | series and estimates for the essay's figures and tables (`derived/paper_*.csv`); no new model |
 
 `code/checks/` holds the calibration of the randomisation tests and an audit of step 14
 against step 1.
