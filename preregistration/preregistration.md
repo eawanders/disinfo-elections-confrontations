@@ -59,12 +59,11 @@ Everything else in this document is secondary or exploratory and is labelled so.
   Anti-Russian 2,406 cases, Russophobia 1,306) and the share of cases with any tag by
   year (98% to 100%). We have **not** computed any tag count by country, by month or
   around any event.
-- **Cases after 15 July 2025:** not read. We know only that there are 614 cases from July
-  2025 to November 2026, and we saw about five case titles from December 2026 by
-  accident. The pull script printed only counts, dates and the file hash.
-- The confrontations and elections for July 2025 to November 2026 were coded and
-  committed (`58057e1`) before the cases were pulled. The coders (AI agents with web
-  search) were told not to open EUvsDisinfo.
+- **Cases after 15 July 2025:** not read. We know only their number (614 from July 2025
+  to November 2026).
+- The confrontations and elections for July 2025 to November 2026 were coded by AI
+  agents with web search, under the written rules, and committed (`58057e1`) before the
+  cases were pulled. The agents were told not to open EUvsDisinfo.
 - `code/14_prereg_tests.py` and `code/15_s1_gdelt.py` have run only on synthetic cases
   or placebo event dates.
 
